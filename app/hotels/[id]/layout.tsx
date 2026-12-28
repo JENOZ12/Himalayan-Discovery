@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import { hotels } from '@/lib/data';
+import { hotels, totalRooms } from '@/lib/data';
+import { hotelFaqs, faqJsonLd } from '@/lib/hotel-faq';
 import { SITE_URL, SITE_NAME } from '@/lib/site';
 
 // The hotel page itself is a client component, so its title, description,
@@ -67,7 +68,11 @@ export default async function HotelLayout({
                       name: f,
                       value: true,
                   })),
+                  ...(hotel.checkIn ? { checkinTime: hotel.checkIn } : {}),
+                  ...(hotel.checkOut ? { checkoutTime: hotel.checkOut } : {}),
+                  ...(totalRooms(hotel) ? { numberOfRooms: totalRooms(hotel) } : {}),
               },
+              faqJsonLd(hotelFaqs(hotel)),
               {
                   '@context': 'https://schema.org',
                   '@type': 'BreadcrumbList',

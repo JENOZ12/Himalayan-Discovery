@@ -31,6 +31,10 @@ const landingPaths = [
     '/best-mountain-view-hotels-himachal',
     '/shimla-to-spiti-road-trip-hotels',
     '/spiti-travel-guide-2026',
+    '/hotels-in-sangla',
+    '/hotels-in-chitkul',
+    '/hotels-in-reckong-peo',
+    '/kinnaur-spiti-road-status',
 ];
 
 export async function GET() {

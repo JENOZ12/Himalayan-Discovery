@@ -70,6 +70,9 @@ export default function Footer() {
                                 { name: 'Honeymoon Specials', href: '/honeymoon-hotels-in-spiti-kinnaur' },
                                 { name: 'Winter Spiti Stays', href: '/winter-spiti-valley-hotels' },
                                 { name: 'Kinner Kailash Views', href: '/hotels-with-kinner-kailash-view' },
+                                { name: 'Hotels in Sangla', href: '/hotels-in-sangla' },
+                                { name: 'Stays near Chitkul', href: '/hotels-in-chitkul' },
+                                { name: 'Near Reckong Peo', href: '/hotels-in-reckong-peo' },
                             ].map((link) => (
                                 <li key={link.name}>
                                     <Link href={link.href} className="text-base font-serif text-white/60 hover:text-white hover:translate-x-2 transition-all block">
@@ -92,6 +95,7 @@ export default function Footer() {
                                 { name: 'Kinnaur Road Trip', href: '/destinations/kinnaur-spiti-road-trip' },
                                 { name: 'Kaza Travel Guide', href: '/destinations/kaza-travel-guide' },
                                 { name: 'Manali to Spiti', href: '/destinations/manali-to-spiti-road-trip' },
+                                { name: 'Road Status', href: '/kinnaur-spiti-road-status' },
                                 { name: 'Pin Valley Park', href: '/destinations/pin-valley-national-park' },
                                 { name: 'View All Destinations', href: '/destinations' },
                             ].map((link) => (
