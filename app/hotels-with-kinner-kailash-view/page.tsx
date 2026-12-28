@@ -37,7 +37,7 @@ export default function PeakViewPage() {
         <main className="min-h-screen bg-[var(--background)]">
             <section className="h-screen relative flex items-center justify-center">
                 <div className="absolute inset-0 z-0">
-                    <img src="/images/kalpa-hero.png" alt="The Kinner Kailash range seen from Kalpa" className="w-full h-full object-cover brightness-50" />
+                    <img src="/images/kalpa-hero.webp" alt="The Kinner Kailash range seen from Kalpa" className="w-full h-full object-cover brightness-50" />
                 </div>
                 <div className="relative z-10 text-center px-6">
                     <h1 className="text-5xl md:text-8xl font-serif text-white mb-8 tracking-tighter">Hotels with a<br />Kinner Kailash View</h1>

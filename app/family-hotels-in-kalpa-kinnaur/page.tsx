@@ -41,7 +41,7 @@ export default function FamilyKalpaPage() {
         <main className="min-h-screen bg-[var(--background)] selection:text-black selection:bg-[var(--gold-accent)]">
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden border-b border-white/10">
                 <div className="absolute inset-0">
-                    <img src="/images/family-hero.png" alt="Family Vacation" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/family-hero.webp" alt="Family Vacation" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">

@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { Star } from 'lucide-react';
@@ -17,7 +18,7 @@ export default function LuxuryKinnaurPage() {
         <main className="min-h-screen bg-[var(--background)] selection:text-black selection:bg-[var(--gold-accent)]">
             <section className="relative h-[70vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/luxury-hero.png" alt="Luxury Interior" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/luxury-hero.webp" alt="Luxury Interior" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">
@@ -49,7 +50,7 @@ export default function LuxuryKinnaurPage() {
                 <div className="container mx-auto px-6">
                     <div className="grid md:grid-cols-2 gap-16 items-center">
                         <div className="order-2 md:order-1">
-                            <img src="/images/luxury-amenities.png" alt="Luxury Amenities" className="rounded-2xl border border-white/10" />
+                            <img src="/images/luxury-amenities.webp" alt="Luxury Amenities" className="rounded-2xl border border-white/10" />
                         </div>
                         <div className="order-1 md:order-2">
                             <h2 className="text-3xl md:text-5xl font-serif text-white mb-8">Redefining Mountain Luxury</h2>
@@ -90,6 +91,20 @@ export default function LuxuryKinnaurPage() {
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "Is room service available round the clock?",
+        "answer": "Yes, hotels like White Nest and Sarahan Inn offer extended room service hours. While not 24/7 in the strict city sense, staff is always available for emergencies and late-night needs."
+    },
+    {
+        "question": "Do high-end hotels have elevators?",
+        "answer": "Most properties in Kinnaur are low-rise (2-3 floors) to respect local building codes and do not have elevators. However, ground floor rooms are available upon request for seniors."
+    },
+    {
+        "question": "Is the parking secure?",
+        "answer": "Absolutely. All our listed luxury properties have private, secure parking spaces within the hotel premises, safe for your luxury SUVs or sedans."
+    }
+]} />
         </main>
     );
 }

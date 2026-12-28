@@ -103,7 +103,7 @@ export default function AboutPage() {
             <section className="hero-section relative h-screen flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img
-                        src="/visual-journey/kalpa.png"
+                        src="/visual-journey/kalpa.webp"
                         alt="Kinnaur Landscape"
                         className="parallax-bg w-full h-[120%] object-cover brightness-[0.35]"
                     />
@@ -152,7 +152,7 @@ export default function AboutPage() {
                         <div className="absolute left-4 md:left-1/2 w-3 h-3 bg-[var(--gold-accent)] rounded-full -translate-x-1/2 ring-8 ring-[#050505] shadow-[0_0_20px_rgba(251,191,36,0.4)]" />
                         <div className="md:w-1/2 order-2 pl-12 md:pl-0">
                             <div className="timeline-img-container aspect-video bg-white/5 rounded-sm overflow-hidden border border-white/5 opacity-80 hover:opacity-100 transition-opacity">
-                                <img src="/visual-journey/pin-valley.png" alt="Early Days" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-125" />
+                                <img src="/visual-journey/pin-valley.webp" alt="Early Days" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-125" />
                             </div>
                         </div>
                     </div>
@@ -161,7 +161,7 @@ export default function AboutPage() {
                     <div className="timeline-item flex flex-col md:flex-row gap-12 md:gap-24 items-center relative">
                         <div className="md:w-1/2 md:text-right order-2 md:order-1 pl-12 md:pl-0">
                             <div className="timeline-img-container aspect-video bg-white/5 rounded-sm overflow-hidden border border-white/5 opacity-80 hover:opacity-100 transition-opacity">
-                                <img src="/visual-journey/kaza.png" alt="Establishment" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-125" />
+                                <img src="/visual-journey/kaza.webp" alt="Establishment" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-125" />
                             </div>
                         </div>
                         <div className="absolute left-4 md:left-1/2 w-3 h-3 bg-[var(--gold-accent)] rounded-full -translate-x-1/2 ring-8 ring-[#050505] shadow-[0_0_20px_rgba(251,191,36,0.4)]" />
@@ -189,7 +189,7 @@ export default function AboutPage() {
                         <div className="absolute left-4 md:left-1/2 w-3 h-3 bg-[var(--gold-accent)] rounded-full -translate-x-1/2 ring-8 ring-[#050505] shadow-[0_0_20px_rgba(251,191,36,0.4)]" />
                         <div className="md:w-1/2 order-2 pl-12 md:pl-0">
                             <div className="timeline-img-container aspect-video bg-white/5 rounded-sm overflow-hidden border border-white/5 opacity-80 hover:opacity-100 transition-opacity">
-                                <img src="/visual-journey/chitkul.png" alt="Rupin River View" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-125" />
+                                <img src="/visual-journey/chitkul.webp" alt="Rupin River View" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-125" />
                             </div>
                         </div>
                     </div>
@@ -199,7 +199,7 @@ export default function AboutPage() {
             {/* 3. Our Mission (Glassmorphic) */}
             <section className="py-32 relative overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/visual-journey/chandratal.png" className="w-full h-full object-cover brightness-[0.2] blur-sm" />
+                    <img src="/visual-journey/chandratal.webp" className="w-full h-full object-cover brightness-[0.2] blur-sm" />
                 </div>
                 <div className="container mx-auto px-6 max-w-5xl relative z-10 text-center">
                     <Heart className="w-16 h-16 text-[var(--gold-accent)] mx-auto mb-8 animate-pulse" />
@@ -234,7 +234,7 @@ export default function AboutPage() {
                     {/* Naresh Jishtu */}
                     <div className="team-card group relative cursor-none">
                         <div className="aspect-[4/5] overflow-hidden bg-[#111] mb-6 border border-white/10 group-hover:border-[var(--gold-accent)] transition-colors relative">
-                            <img src="/team/naresh-jishtu.png" alt="Naresh Jishtu" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
+                            <img src="/team/naresh-jishtu.webp" alt="Naresh Jishtu" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                         </div>
                         <h3 className="text-3xl font-serif text-white mb-2">Naresh Jishtu</h3>
@@ -245,7 +245,7 @@ export default function AboutPage() {
                     {/* Laiq Ram Thakur (Reverse Scroll Effect) */}
                     <div className="team-card team-col-reverse group relative cursor-none md:translate-y-12">
                         <div className="aspect-[4/5] overflow-hidden bg-[#111] mb-6 border border-white/10 group-hover:border-[var(--gold-accent)] transition-colors relative">
-                            <img src="/team/laiq-ram-thakur.png" alt="Laiq Ram Thakur" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
+                            <img src="/team/laiq-ram-thakur.webp" alt="Laiq Ram Thakur" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                         </div>
                         <h3 className="text-3xl font-serif text-white mb-2">Laiq Ram Thakur</h3>

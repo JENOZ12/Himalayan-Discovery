@@ -9,29 +9,29 @@ gsap.registerPlugin(ScrollTrigger);
 
 const FILM_IMAGES = [
     // New Cinematic Generations
-    "/visual-journey/langza.png",
-    "/visual-journey/dhankar.png",
-    "/visual-journey/nako.png",
-    "/visual-journey/kunzum.png",
+    "/visual-journey/langza.webp",
+    "/visual-journey/dhankar.webp",
+    "/visual-journey/nako.webp",
+    "/visual-journey/kunzum.webp",
     // Classics
-    "/visual-journey/key.png",
-    "/visual-journey/chandratal.png",
-    "/visual-journey/kaza.png",
-    "/visual-journey/pin-valley.png",
-    "/visual-journey/kalpa.png",
-    "/visual-journey/chitkul.png",
+    "/visual-journey/key.webp",
+    "/visual-journey/chandratal.webp",
+    "/visual-journey/kaza.webp",
+    "/visual-journey/pin-valley.webp",
+    "/visual-journey/kalpa.webp",
+    "/visual-journey/chitkul.webp",
     // Hero Collection
-    "/hero/spiti.png",
-    "/hero/kinnaur.png",
-    "/hero/pabbar.png",
-    "/hero/shimla.png",
-    "/hero/grand.png",
+    "/hero/spiti.webp",
+    "/hero/kinnaur.webp",
+    "/hero/pabbar.webp",
+    "/hero/shimla.webp",
+    "/hero/grand.webp",
     // Repeats for Length
-    "/visual-journey/langza.png",
-    "/visual-journey/dhankar.png",
-    "/visual-journey/nako.png",
-    "/visual-journey/kunzum.png",
-    "/visual-journey/key.png"
+    "/visual-journey/langza.webp",
+    "/visual-journey/dhankar.webp",
+    "/visual-journey/nako.webp",
+    "/visual-journey/kunzum.webp",
+    "/visual-journey/key.webp"
 ];
 
 export default function FilmStripGallery() {

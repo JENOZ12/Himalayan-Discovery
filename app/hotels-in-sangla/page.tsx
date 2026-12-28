@@ -39,13 +39,13 @@ export default function SanglaHotelsPage() {
         <AreaStayPage
             eyebrow="Sangla valley, Kinnaur"
             title="Hotels in Sangla Valley"
-            heroImage="/images/rakchham-hero.png"
+            heroImage="/images/rakchham-hero.webp"
             heroAlt="The Sangla valley and the Baspa river near Rakchham"
             answer={
                 <p>
                     For a stay in the Sangla valley we book two places in Rakchham, up the valley from Sangla on the way to Chitkul:{' '}
                     <Link href="/hotels/rupin-river-view" className="text-[var(--gold-accent)] hover:underline">Hotel Legendary Rupin River View</Link>, with
-                    15 rooms including a family suite, and <Link href="/hotels/shambhu-lodge" className="text-[var(--gold-accent)] hover:underline">The Shambhu Lodge</Link>,
+                    16 rooms including a family suite, and <Link href="/hotels/shambhu-lodge" className="text-[var(--gold-accent)] hover:underline">The Shambhu Lodge</Link>,
                     a smaller stone-and-timber lodge. Sangla is about 38 km from Kalpa and Chitkul is about 24 km beyond Sangla.
                 </p>
             }

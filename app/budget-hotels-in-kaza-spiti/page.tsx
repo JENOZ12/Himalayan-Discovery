@@ -1,22 +1,23 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 
 export const metadata: Metadata = {
     title: 'Budget Hotels in Kaza | Affordable Stays in Spiti',
     description: 'Find clean, comfortable and affordable hotels in Kaza. Perfect for backpackers and road trippers looking for value in Spiti Valley.',
-    keywords: ['Budget Hotels Kaza', 'Cheap stays Spiti', 'Hostels in Kaza', 'Hotel Palvey'],
+    keywords: ['Budget Hotels Kaza', 'Cheap stays Spiti', 'Hotels in Kaza', 'Delek House Kaza', 'Hotel Palvey Kaza'],
     alternates: { canonical: '/budget-hotels-in-kaza-spiti' },
 };
 
 export default function KazaBudgetPage() {
-    const kazaHotels = hotels.filter(h => h.location === 'Kaza' || h.type === 'BUDGET');
+    const kazaHotels = hotels.filter((h) => h.location === 'Kaza');
 
     return (
         <main className="min-h-screen bg-[var(--background)] selection:text-black selection:bg-[var(--gold-accent)]">
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/spiti-hotel-hero.png" alt="Kaza Market" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/spiti-hotel-hero.webp" alt="Kaza Market" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">
@@ -80,7 +81,7 @@ export default function KazaBudgetPage() {
                 <h2 className="text-3xl font-serif text-white mb-8">Tips for Budget Travelers</h2>
                 <div className="prose prose-invert prose-lg mx-auto text-white/70">
                     <p>
-                        Spiti can be expensive if not planned well. Staying in Kaza at a budget hotel like <strong>Hotel Palvey</strong> makes sense because it acts as a central hub.
+                        Spiti can be expensive if not planned well. Basing yourself in Kaza makes sense because it is the central hub; for a group, the shared-kitchen stay at <Link href="/hotels/delek-house" className="text-[var(--gold-accent)]">Delek House</Link> is the lower-cost way to stay with us.
                         You can hire a bike or share a taxi to visit nearby villages during the day and return to your affordable base at night.
                         Eating at local dhabas in the Kaza market is also much cheaper (and often tastier) than fancy cafes.
                     </p>
@@ -101,7 +102,7 @@ export default function KazaBudgetPage() {
                         </div>
                         <div className="p-6 rounded-xl bg-white/5 border border-white/5">
                             <h3 className="text-lg font-bold text-white mb-2">Do budget hotels have hot water?</h3>
-                            <p className="text-white/60">Yes, verified budget stays like Hotel Palvey provide hot water, usually via geysers or solar heating. In extreme winter, it might be bucket service.</p>
+                            <p className="text-white/60">Yes, but in deep winter some places switch to hot water by the bucket. Hotel Palvey closes for the winter, so ask us which Kaza hotels are open for your dates and how they heat water.</p>
                         </div>
                         <div className="p-6 rounded-xl bg-white/5 border border-white/5">
                             <h3 className="text-lg font-bold text-white mb-2">Is there an ATM in Kaza?</h3>
@@ -110,6 +111,20 @@ export default function KazaBudgetPage() {
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "Is there a petrol pump in Kaza?",
+        "answer": "Yes, Kaza has the world's highest petrol pump. However, stock can run out, so it's always recommended to top up at Powari/Reckong Peo before entering Spiti."
+    },
+    {
+        "question": "Do budget hotels have hot water?",
+        "answer": "Yes, but in deep winter some places switch to hot water by the bucket. Hotel Palvey closes for the winter, so ask us which Kaza hotels are open for your dates and how they heat water."
+    },
+    {
+        "question": "Is there an ATM in Kaza?",
+        "answer": "There is an SBI ATM in Kaza, but it is frequently out of cash or technical order. Carry sufficient cash from Shimla or Rampur."
+    }
+]} />
         </main>
     );
 }

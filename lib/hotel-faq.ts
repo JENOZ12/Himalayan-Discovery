@@ -43,7 +43,7 @@ export function hotelFaqs(hotel: Hotel): QA[] {
     if (hotel.rooms?.length) {
         faqs.push({
             question: `Do children stay free at ${name}?`,
-            answer: 'Children under 5 stay free if they share the bed. Extra beds for older children and adults are charged per person per night.',
+            answer: 'Children under 5 stay free without an extra bed. Extra beds for older children and adults are charged per person per night.',
         });
     }
 
@@ -52,7 +52,7 @@ export function hotelFaqs(hotel: Hotel): QA[] {
     }
 
     if (hotel.view) {
-        faqs.push({ question: `What is the view from ${name}?`, answer: `${hotel.view}.` });
+        faqs.push({ question: `What is the view from ${name}?`, answer: `From ${name} you look out at the ${hotel.view.charAt(0).toLowerCase()}${hotel.view.slice(1)}. Ask for a room on the view side when you book.` });
     }
 
     faqs.push({

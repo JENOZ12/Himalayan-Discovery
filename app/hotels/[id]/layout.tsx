@@ -32,6 +32,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
             images: [{ url: hotel.image, alt: hotel.imageAlt || `${name}, ${hotel.location}` }],
             type: 'website',
         },
+        twitter: {
+            card: 'summary_large_image',
+            title,
+            description,
+            images: [hotel.image],
+        },
+        keywords: [name, `${name} ${hotel.location}`, `hotels in ${hotel.location}`, `${hotel.location} hotel booking`],
     };
 }
 

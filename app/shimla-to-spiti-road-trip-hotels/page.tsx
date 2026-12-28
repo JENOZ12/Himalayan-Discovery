@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 
@@ -18,7 +19,7 @@ export default function RoadTripPage() {
         <main className="min-h-screen bg-[var(--background)]">
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden mb-12">
                 <div className="absolute inset-0">
-                    <img src="/images/road-trip-hero.png" alt="Spiti Road Trip" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/road-trip-hero.webp" alt="Spiti Road Trip" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">
@@ -97,10 +98,20 @@ export default function RoadTripPage() {
                     </div>
                     <div className="bg-white/5 p-6 rounded-xl">
                         <h3 className="text-lg font-bold text-white mb-2">Do these hotels have driver accommodation?</h3>
-                        <p className="text-white/60">Yes, most hotels on the circuit (Sarahan Inn, Him Paradise) offer dormitory beds or modest rooms specifically for drivers at a nominal cost.</p>
+                        <p className="text-white/60">Sarahan Inn has dormitory beds that suit drivers. At other hotels on the circuit, ask us and we will arrange a room or a nearby bed for your driver.</p>
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "Can I drive a hatchback on this route?",
+        "answer": "While people have done it, we highly recommend an SUV or a vehicle with high ground clearance (GC > 180mm). The section from Nako to Kaza often has rough patches and stream crossings."
+    },
+    {
+        "question": "Do these hotels have driver accommodation?",
+        "answer": "Sarahan Inn has dormitory beds that suit drivers. At other hotels on the circuit, ask us and we will arrange a room or a nearby bed for your driver."
+    }
+]} />
         </main>
     );
 }

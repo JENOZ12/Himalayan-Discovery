@@ -40,7 +40,7 @@ export default function Footer() {
                             {[
                                 { name: 'Expeditions', href: '/tours' },
                                 { name: 'Premium Stays', href: '/hotels' },
-                                { name: 'Travel Guide 2026', href: '/spiti-travel-guide-2026' },
+                                { name: 'Spiti Travel Guide', href: '/spiti-travel-guide-2026' },
                                 { name: 'Our Story', href: '/about' },
                                 { name: 'Contact', href: '/contact' }
                             ].map((link) => (

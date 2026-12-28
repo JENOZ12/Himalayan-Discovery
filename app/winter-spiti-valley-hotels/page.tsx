@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { ThermometerSnowflake } from 'lucide-react';
@@ -13,13 +14,13 @@ export const metadata: Metadata = {
 export default function WinterPage() {
     // In reality, only Kaza/Tabo are accessible in deep winter for tourism generally. 
     // Filtering Kaza/Kalpa as they are main winter hubs.
-    const winterHotels = hotels.filter(h => ['Kaza', 'Kalpa', 'Tabo'].includes(h.location));
+    const winterHotels = hotels.filter((h) => ['Kaza', 'Kalpa', 'Tabo'].includes(h.location) && !h.season?.toLowerCase().includes('closed in winter'));
 
     return (
         <main className="min-h-screen bg-[var(--background)]">
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/winter-spiti-hero.png" alt="Winter in Spiti" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/winter-spiti-hero.webp" alt="Winter in Spiti" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 flex items-center gap-4 mb-4 text-center flex-col">
@@ -31,7 +32,7 @@ export default function WinterPage() {
             <section className="py-24 px-6 container mx-auto">
 
                 <p className="text-white/60 text-lg max-w-2xl mb-16">
-                    When the valley turns white, only the toughest remain. These hotels offer the warmth and comfort you need for a winter expedition.
+                    In winter the only way into Spiti is the Shimla to Kinnaur route, because the Manali side over Kunzum Pass is closed. These are the Kalpa and Kaza hotels we book outside the summer season; Hotel Palvey in Kaza closes for winter. Message us before you book to confirm which are open for your dates, and see the <Link href="/kinnaur-spiti-road-status" className="text-[var(--gold-accent)] underline">Kinnaur and Spiti road status</Link>.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -99,6 +100,16 @@ export default function WinterPage() {
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "Will there be running water?",
+        "answer": "Mostly no. At -20°C, pipes burst. Hotels provide water in buckets for washing. For toilets, be mentally prepared to use dry compost toilets in many homestays."
+    },
+    {
+        "question": "Can we drive our own car?",
+        "answer": "Unless you are a 4x4 expert on black ice, NO. We strongly recommend hiring local 4x4 taxis with experienced winter drivers who know the terrain."
+    }
+]} />
         </main>
     );
 }

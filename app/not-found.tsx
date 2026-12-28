@@ -8,7 +8,7 @@ export default function NotFound() {
             {/* Background */}
             <div className="absolute inset-0 z-0">
                 <div className="absolute inset-0 bg-black/60 z-10" />
-                <img src="/hero/spiti.png" alt="Lost" className="w-full h-full object-cover filter grayscale brightness-50" />
+                <img src="/hero/spiti.webp" alt="Lost" className="w-full h-full object-cover filter grayscale brightness-50" />
             </div>
 
             <div className="relative z-10 text-center px-6">

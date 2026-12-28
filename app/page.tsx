@@ -21,7 +21,7 @@ const INITIAL_SLIDES = [
     title: "SPITI VALLEY",
     subtitle: "The Middle Land",
     desc: "In the depths of the Himalayas most remote mountains lies a cold desert guarded by the Golden Buddha of Langza.",
-    img: "/visual-journey/langza.png",
+    img: "/visual-journey/langza.webp",
     color: "#2DD4BF"
   },
   {
@@ -29,7 +29,7 @@ const INITIAL_SLIDES = [
     title: "KINNAUR",
     subtitle: "Land of Gods",
     desc: "A lush gateway to Spiti featuring the serene Nako Lake, ancient forts, and the last village of India.",
-    img: "/visual-journey/nako.png",
+    img: "/visual-journey/nako.webp",
     color: "#FBBF24"
   },
   {
@@ -37,7 +37,7 @@ const INITIAL_SLIDES = [
     title: "CHANDRATAL",
     subtitle: "Moon Lake",
     desc: "Camping by the pristine crescent-shaped lake situated at 4,300 meters. A night sky you will never forget.",
-    img: "/hero/chandratal.png",
+    img: "/hero/chandratal.webp",
     color: "#60A5FA"
   },
   {
@@ -45,7 +45,7 @@ const INITIAL_SLIDES = [
     title: "PABBAR VALLEY",
     subtitle: "The Unexpected Route",
     desc: "Cross the mighty Chanshal Pass and explore the untouched beauty of Rohru and the Pabbar river.",
-    img: "/hero/pabbar.png",
+    img: "/hero/pabbar.webp",
     color: "#F472B6"
   },
   {
@@ -53,7 +53,7 @@ const INITIAL_SLIDES = [
     title: "SHIMLA ROUTE",
     subtitle: "The Classic Ascent",
     desc: "The gradual ascent from the Queen of Hills into the rugged terrain of Spiti. Perfect for acclimatization.",
-    img: "/hero/shimla.png",
+    img: "/hero/shimla.webp",
     color: "#34D399"
   },
   {
@@ -61,7 +61,7 @@ const INITIAL_SLIDES = [
     title: "GRAND CIRCUIT",
     subtitle: "The Ultimate Road Trip",
     desc: "The magnum opus of Himalayan road trips. A complete circuit covering Shimla, Sarahan, Kalpa, Kaza, and Manali.",
-    img: "/hero/grand.png",
+    img: "/hero/grand.webp",
     color: "#A78BFA"
   }
 ];
@@ -227,9 +227,12 @@ export default function Home() {
         </div>
         <div className="container mx-auto px-6 md:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center h-full pt-20">
           <div className="text-white space-y-8 max-w-2xl">
-            <h1 className="hero-title text-6xl md:text-8xl font-serif font-bold leading-[0.9] tracking-tight uppercase">
-              {activeSlide.title}
+            <h1 className="text-xs md:text-sm font-mono uppercase tracking-[0.25em] text-[var(--gold-accent)]">
+              Hotels, homestays and tours in Kalpa, Kinnaur and Spiti
             </h1>
+            <p className="hero-title text-6xl md:text-8xl font-serif font-bold leading-[0.9] tracking-tight uppercase">
+              {activeSlide.title}
+            </p>
             <p className="hero-desc text-lg md:text-xl text-white/70 font-light leading-relaxed max-w-md">
               {activeSlide.desc}
             </p>
@@ -415,12 +418,12 @@ export default function Home() {
 
         <div className="flex flex-nowrap w-[600vw] h-full">
           {[
-            { id: 1, title: 'Barren Beauty', img: '/visual-journey/kaza.png', loc: 'Kaza' },
-            { id: 2, title: 'Starry Nights', img: '/visual-journey/chandratal.png', loc: 'Chandratal' },
-            { id: 3, title: 'River Crossings', img: '/visual-journey/pin-valley.png', loc: 'Pin Valley' },
-            { id: 4, title: 'Monastic Life', img: '/visual-journey/key.png', loc: 'Key Monastery' },
-            { id: 5, title: 'Sacred Peaks', img: '/visual-journey/kalpa.png', loc: 'Kalpa' },
-            { id: 6, title: 'Last Village', img: '/visual-journey/chitkul.png', loc: 'Chitkul' }
+            { id: 1, title: 'Barren Beauty', img: '/visual-journey/kaza.webp', loc: 'Kaza' },
+            { id: 2, title: 'Starry Nights', img: '/visual-journey/chandratal.webp', loc: 'Chandratal' },
+            { id: 3, title: 'River Crossings', img: '/visual-journey/pin-valley.webp', loc: 'Pin Valley' },
+            { id: 4, title: 'Monastic Life', img: '/visual-journey/key.webp', loc: 'Key Monastery' },
+            { id: 5, title: 'Sacred Peaks', img: '/visual-journey/kalpa.webp', loc: 'Kalpa' },
+            { id: 6, title: 'Last Village', img: '/visual-journey/chitkul.webp', loc: 'Chitkul' }
           ].map((item, i) => (
             <div key={i} className="gallery-item w-screen h-full relative flex-shrink-0 border-r border-white/10">
               <img src={item.img} alt={item.title} className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" />
@@ -464,7 +467,7 @@ export default function Home() {
 
           <div className="mt-12 text-center">
             <Link href="/spiti-travel-guide-2026" className="text-white border-b border-[var(--gold-accent)] pb-1 hover:text-[var(--gold-accent)] transition-colors text-sm font-bold uppercase tracking-widest">
-              View All 150+ Questions (2026 Edition)
+              View All 150+ Questions (2027 Edition)
             </Link>
           </div>
         </div>
@@ -477,7 +480,7 @@ export default function Home() {
       <section className="py-24 px-6 relative overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/spiti-night-sky.png"
+            src="/images/spiti-night-sky.webp"
             className="w-full h-full object-cover brightness-[0.2]"
             alt="Newsletter Background"
           />
@@ -520,7 +523,7 @@ export default function Home() {
           </Link>
         </div>
         <div className="absolute bottom-0 w-full overflow-hidden leading-none opacity-5 pointer-events-none">
-          <h1 className="text-[15vw] font-bold text-white whitespace-nowrap">HIMALAYAN DISCOVERY</h1>
+          <div aria-hidden="true" className="text-[15vw] font-bold text-white whitespace-nowrap">HIMALAYAN DISCOVERY</div>
         </div>
       </section>
 

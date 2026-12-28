@@ -23,7 +23,7 @@ export default function SpitiHotelsPage() {
             <section className="relative h-[70vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
                     <img
-                        src="/images/spiti-night-sky.png"
+                        src="/images/spiti-night-sky.webp"
                         alt="Spiti Valley Night Sky"
                         className="w-full h-full object-cover brightness-[0.4]"
                     />
@@ -78,7 +78,7 @@ export default function SpitiHotelsPage() {
                     </div>
                     <div className="relative h-[400px] rounded-2xl overflow-hidden border border-white/10">
                         <img
-                            src="/images/kaza-monastery.png"
+                            src="/images/kaza-monastery.webp"
                             alt="Kaza Monastery View"
                             className="w-full h-full object-cover"
                         />

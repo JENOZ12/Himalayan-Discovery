@@ -35,7 +35,7 @@ export default function ReckongPeoStaysPage() {
         <AreaStayPage
             eyebrow="Reckong Peo and Kalpa, Kinnaur"
             title="Hotels Near Reckong Peo"
-            heroImage="/visual-journey/kalpa.png"
+            heroImage="/visual-journey/kalpa.webp"
             heroAlt="Kalpa village on the slope above Reckong Peo"
             answer={
                 <p>

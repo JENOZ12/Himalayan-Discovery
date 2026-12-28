@@ -69,7 +69,7 @@ export default function Navbar() {
         { name: 'Tours', href: '/tours' },
         { name: 'Destinations', href: '/destinations' },
         { name: 'Hotels', href: '/hotels' },
-        { name: 'Guide \'26', href: '/spiti-travel-guide-2026' },
+        { name: 'Guide \'27', href: '/spiti-travel-guide-2026' },
         { name: 'About', href: '/about' },
         { name: 'Contact', href: '/contact' },
     ];

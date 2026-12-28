@@ -51,7 +51,7 @@ export default function KalpaHotelsPage() {
             {/* Hero Section */}
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/kalpa-hero.png" alt="Kalpa village below the Kinner Kailash range" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/kalpa-hero.webp" alt="Kalpa village below the Kinner Kailash range" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
 
@@ -111,7 +111,7 @@ export default function KalpaHotelsPage() {
                         </div>
                     </div>
                     <div className="relative h-[400px] rounded-2xl overflow-hidden border border-white/10">
-                        <img src="/images/apple-orchards.png" alt="Apple orchards around Kalpa village" className="w-full h-full object-cover" />
+                        <img src="/images/apple-orchards.webp" alt="Apple orchards around Kalpa village" className="w-full h-full object-cover" />
                     </div>
                 </div>
             </section>

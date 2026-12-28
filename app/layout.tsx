@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: 'Himalayan Discovery',
     images: [
       {
-        url: '/hero/spiti.png',
+        url: '/hero/spiti.webp',
         width: 1024,
         height: 1024,
         alt: 'Spiti Valley road trip with Himalayan Discovery',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Himalayan Discovery',
     description: 'Uncharted Adventures in the Himalayas. Premium Tours & Stays.',
-    images: ['/hero/spiti.png'],
+    images: ['/hero/spiti.webp'],
   },
   icons: {
     icon: '/favicon.ico',
@@ -96,7 +96,7 @@ export default function RootLayout({
               "alternateName": BUSINESS.alternateName,
               "url": `${SITE_URL}/`,
               "logo": `${SITE_URL}/logo.jpg`,
-              "image": `${SITE_URL}/hero/spiti.png`,
+              "image": `${SITE_URL}/hero/spiti.webp`,
               "telephone": BUSINESS.telephone,
               "email": BUSINESS.email,
               "address": { "@type": "PostalAddress", ...BUSINESS.address },

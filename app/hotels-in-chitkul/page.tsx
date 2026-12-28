@@ -39,7 +39,7 @@ export default function ChitkulStaysPage() {
         <AreaStayPage
             eyebrow="Chitkul, Kinnaur"
             title="Where to Stay Near Chitkul"
-            heroImage="/visual-journey/chitkul.png"
+            heroImage="/visual-journey/chitkul.webp"
             heroAlt="Chitkul village and the upper Baspa valley"
             answer={
                 <p>
