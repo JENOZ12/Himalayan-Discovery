@@ -26,7 +26,7 @@ export default function MountainViewPage() {
                     {viewHotels.map(hotel => (
                         <Link href={`/hotels/${hotel.id}`} key={hotel.id} className="block group">
                             <div className="relative h-[400px] overflow-hidden rounded-t-full mb-6 border border-white/10 group-hover:border-[var(--gold-accent)] transition-colors">
-                                <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" referrerPolicy="no-referrer" />
+                                <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" referrerPolicy="no-referrer" />
                             </div>
                             <div className="text-center">
                                 <h3 className="text-2xl font-serif text-white mb-2">{hotel.name}</h3>

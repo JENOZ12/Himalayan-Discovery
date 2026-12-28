@@ -31,7 +31,7 @@ export default function FamilyKalpaPage() {
                         <div key={hotel.id} className="bg-white/5 p-8 rounded-2xl hover:bg-white/10 transition-colors">
                             <div className="flex flex-col md:flex-row gap-8 items-center">
                                 <div className="w-full md:w-1/3 h-48 rounded-lg overflow-hidden">
-                                    <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                                    <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                                 </div>
                                 <div className="w-full md:w-2/3">
                                     <h3 className="text-2xl font-serif text-white mb-2">{hotel.name}</h3>

@@ -82,7 +82,7 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                     <div className="absolute inset-0">
                         <img
                             src={hotel.image}
-                            alt={hotel.name}
+                            alt={hotel.imageAlt || hotel.name}
                             referrerPolicy="no-referrer"
                             className="hero-img w-full h-full object-cover brightness-[0.6]"
                         />
@@ -179,7 +179,7 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                                         >
                                             <img
                                                 src={img}
-                                                alt={`Gallery ${i}`}
+                                                alt={hotel.galleryAlts?.[i] || `${hotel.name} photo ${i + 1}`}
                                                 referrerPolicy="no-referrer"
                                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                                             />

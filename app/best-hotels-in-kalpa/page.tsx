@@ -97,7 +97,7 @@ export default function KalpaHotelsPage() {
                                 <div className="md:w-5/12 relative h-[300px] md:h-auto overflow-hidden">
                                     <img
                                         src={hotel.image}
-                                        alt={hotel.name}
+                                        alt={hotel.imageAlt || hotel.name}
                                         referrerPolicy="no-referrer"
                                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                     />

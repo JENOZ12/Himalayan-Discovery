@@ -31,7 +31,7 @@ export default function LuxuryKinnaurPage() {
                     {luxuryHotels.map(hotel => (
                         <Link href={`/hotels/${hotel.id}`} key={hotel.id} className="group">
                             <div className="relative h-[400px] rounded-2xl overflow-hidden mb-6">
-                                <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" referrerPolicy="no-referrer" />
+                                <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" referrerPolicy="no-referrer" />
                                 <div className="absolute top-4 right-4 bg-white/10 backdrop-blur-md px-4 py-1 rounded-full flex items-center gap-1 text-white">
                                     <Star className="w-3 h-3 fill-[var(--gold-accent)] text-[var(--gold-accent)]" /> {hotel.rating}.0
                                 </div>

@@ -375,7 +375,7 @@ export default function Home() {
             {hotels.slice(0, 3).map((hotel) => (
               <Link key={hotel.id} href={`/hotels/${hotel.id}`} className="group bg-[#111] border border-white/10 overflow-hidden hover:border-[var(--gold-accent)] transition-colors duration-300 block">
                 <div className="aspect-video overflow-hidden relative">
-                  <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                   <div className="absolute top-4 right-4 bg-black/80 backdrop-blur text-[var(--gold-accent)] px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-full">
                     {hotel.type}
                   </div>

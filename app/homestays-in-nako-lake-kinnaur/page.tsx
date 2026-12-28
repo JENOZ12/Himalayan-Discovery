@@ -38,7 +38,7 @@ export default function NakoPage() {
                     {nakoHotels.length > 0 ? nakoHotels.map(hotel => (
                         <div key={hotel.id} className="bg-[#0f0f0f] border border-white/10 rounded-2xl overflow-hidden flex flex-col md:flex-row-reverse">
                             <div className="md:w-1/2 h-[300px] md:h-auto">
-                                <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover" />
+                                <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover" />
                             </div>
                             <div className="md:w-1/2 p-8 flex flex-col justify-center text-right">
                                 <h3 className="text-2xl font-serif text-white mb-2">{hotel.name}</h3>
