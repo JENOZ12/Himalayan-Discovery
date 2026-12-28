@@ -15,6 +15,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
         title: page.metaTitle,
         description: page.metaDescription,
+        alternates: { canonical: `/destinations/${page.slug}` },
+        openGraph: {
+            title: page.metaTitle,
+            description: page.metaDescription,
+            url: `/destinations/${page.slug}`,
+            images: [{ url: page.heroImage, alt: page.title }],
+        },
     };
 }
 
@@ -27,6 +34,18 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
     }
 
     const relatedTour = tours.find((t) => t.id === page.relatedTourId) || tours[0];
+
+    const faqJsonLd = page.faq.length
+        ? {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": page.faq.map((item) => ({
+                  "@type": "Question",
+                  "name": item.question,
+                  "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+              }))
+          }
+        : null;
 
     const jsonLd = {
         "@context": "https://schema.org",
@@ -47,6 +66,12 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
+            {faqJsonLd && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+                />
+            )}
 
             {/* Hero Section */}
             <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">

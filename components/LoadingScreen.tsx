@@ -9,7 +9,7 @@ const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()_+-=[]{}|;:,.<>?";
 
 export default function LoadingScreen() {
     const containerRef = useRef<HTMLDivElement>(null);
-    const titleRef = useRef<HTMLHeadingElement>(null);
+    const titleRef = useRef<HTMLDivElement>(null);
     const subRef = useRef<HTMLSpanElement>(null);
     const [complete, setComplete] = useState(false);
 
@@ -125,9 +125,9 @@ export default function LoadingScreen() {
             {/* Centered Content */}
             <div className="loader-content glitch-container absolute inset-0 z-[60] flex flex-col items-center justify-center mix-blend-difference">
                 <div className="flex flex-col items-center">
-                    <h1 ref={titleRef} className="glitch-text text-5xl md:text-9xl font-mono font-bold text-white tracking-tighter uppercase">
+                    <div ref={titleRef} aria-hidden="true" className="glitch-text text-5xl md:text-9xl font-mono font-bold text-white tracking-tighter uppercase">
                         {/* HIMALAYAN */}
-                    </h1>
+                    </div>
                     <span ref={subRef} className="glitch-text text-xl md:text-3xl font-mono text-white/50 tracking-[0.5em] uppercase mt-2 md:mt-4">
                         {/* DISCOVERY */}
                     </span>

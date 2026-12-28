@@ -42,7 +42,6 @@ export default function Footer() {
                                 { name: 'Premium Stays', href: '/hotels' },
                                 { name: 'Travel Guide 2026', href: '/spiti-travel-guide-2026' },
                                 { name: 'Our Story', href: '/about' },
-                                { name: 'Journal', href: '/blog' },
                                 { name: 'Contact', href: '/contact' }
                             ].map((link) => (
                                 <li key={link.name}>

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     description: 'Find the best hotels and authentic homestays in Spiti Valley. From luxury tents in lovely Kaza to cozy mud houses in Nako and Tabo. Experience the warmth of Spitian hospitality.',
     keywords: ['Spiti Valley Hotels', 'Kaza Homestays', 'Hotels in Nako', 'Tabo Monastery Stay', 'Best Hotels in Spiti', 'Luxury Camps Spiti'],
     alternates: {
-        canonical: 'https://himalayandiscovery.com/spiti-valley-hotels-homestays',
+        canonical: '/spiti-valley-hotels-homestays',
     },
 };
 

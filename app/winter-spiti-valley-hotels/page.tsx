@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     title: 'Winter Stays in Spiti Valley | Heated Rooms & Warm Hospitality',
     description: 'Surviving the Spiti winter requires the right stay. Discover hotels and homestays that remain open in winter with heating facilities.',
     keywords: ['Winter Spiti Hotels', 'Kaza Hotels in January', 'Heated Rooms Spiti', 'Winter Homestays'],
-    alternates: { canonical: 'https://himalayandiscovery.com/winter-spiti-valley-hotels' },
+    alternates: { canonical: '/winter-spiti-valley-hotels' },
 };
 
 export default function WinterPage() {

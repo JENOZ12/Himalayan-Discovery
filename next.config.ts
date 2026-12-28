@@ -1,6 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Old URLs from the previous site that Google still crawls and reports as 404.
+  async redirects() {
+    return [
+      { source: '/home', destination: '/', permanent: true },
+      { source: '/tour/:slug*', destination: '/tours', permanent: true },
+      { source: '/tour-category/:slug*', destination: '/tours', permanent: true },
+      { source: '/tour-classic-with-detail-2-columns/:slug*', destination: '/tours', permanent: true },
+      { source: '/foreigner-visits', destination: '/spiti-travel-guide-2026', permanent: true },
+    ];
+  },
   images: {
     remotePatterns: [
       {

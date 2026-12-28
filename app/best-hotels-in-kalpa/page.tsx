@@ -4,11 +4,11 @@ import { hotels } from '@/lib/data';
 import { ArrowUpRight, Check, MapPin, Star, Mountain, Coffee, Wifi } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: 'Best Hotels in Kalpa with Kinner Kailash View | 2025 Guide',
+    title: 'Hotels in Kalpa, Kinnaur: Best Stays with Kinner Kailash View',
     description: 'Looking for the best hotels in Kalpa? Discover our curated selection of verified stays offering breathtaking 180-degree views of the Kinner Kailash peak, premium amenities, and authentic Kinnauri hospitality.',
     keywords: ['Hotels in Kalpa', 'Kinner Kailash View Hotels', 'Best places to stay in Kinnaur', 'Kalpa Homestays', 'Luxury Hotels Kalpa'],
     alternates: {
-        canonical: 'https://himalayandiscovery.com/best-hotels-in-kalpa',
+        canonical: '/best-hotels-in-kalpa',
     },
 };
 

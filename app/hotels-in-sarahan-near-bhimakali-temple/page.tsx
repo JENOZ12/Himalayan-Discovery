@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     title: 'Best Hotels in Sarahan near Bhimakali Temple | 2025 Guide',
     description: 'Find the best hotels in Sarahan, Himachal Pradesh. Stay near the famous Bhimakali Temple with majestic views of Shrikhand Mahadev peak.',
     keywords: ['Hotels in Sarahan', 'Sarahan Inn', 'Bhimakali Temple Stay', 'Hotels near Jeori', 'View of Shrikhand Mahadev'],
-    alternates: { canonical: 'https://himalayandiscovery.com/hotels-in-sarahan-near-bhimakali-temple' },
+    alternates: { canonical: '/hotels-in-sarahan-near-bhimakali-temple' },
 };
 
 export default function SarahanPage() {

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     title: 'Luxury Hotels in Kinnaur Valley | Premium Stays 2025',
     description: 'Discover the finest luxury hotels in Kinnaur. Experience premium comfort, wooden interiors, and stunning mountain views in Kalpa and Sarahan.',
     keywords: ['Luxury Hotels Kinnaur', 'Best Hotels Kalpa', 'Premium Stays Sarahan', '5 Star Experience Kinnaur'],
-    alternates: { canonical: 'https://himalayandiscovery.com/luxury-hotels-in-kinnaur-valley' },
+    alternates: { canonical: '/luxury-hotels-in-kinnaur-valley' },
 };
 
 export default function LuxuryKinnaurPage() {

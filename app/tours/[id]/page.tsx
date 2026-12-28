@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { tours } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import TourDetailClient from './TourDetailClient';
+import { SITE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
     const { id } = await params;
@@ -10,11 +11,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     if (!tour) {
         return {
             title: 'Tour Not Found',
+            robots: { index: false },
         };
     }
 
     return {
-        title: `${tour.title} | Himalayan Discovery`,
+        title: tour.title,
+        alternates: { canonical: `/tours/${tour.id}` },
         description: tour.description.substring(0, 160),
         openGraph: {
             title: tour.title,
@@ -27,6 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
                     alt: tour.title,
                 }
             ],
+            url: `/tours/${tour.id}`,
             type: 'website',
         },
     };
@@ -47,7 +51,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
         provider: {
             '@type': 'Organization',
             name: 'Himalayan Discovery',
-            url: 'https://himalayadiscovery.com'
+            url: `${SITE_URL}/`
         },
         itinerary: (tour.itinerary || []).map(item => ({
             '@type': 'TouristAttraction',

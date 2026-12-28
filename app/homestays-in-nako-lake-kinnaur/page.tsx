@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     title: 'Best Homestays in Nako Lake | Authentic Clay Houses',
     description: 'Experience living in a 1000-year-old village. Stay in traditional mud houses near the sacred Nako Lake. Best homestays in Nako Kinnaur.',
     keywords: ['Nako Lake Homestay', 'Hotels in Nako', 'Nako Monastery stay', 'Mud houses Spiti'],
-    alternates: { canonical: 'https://himalayandiscovery.com/homestays-in-nako-lake-kinnaur' },
+    alternates: { canonical: '/homestays-in-nako-lake-kinnaur' },
 };
 
 export default function NakoPage() {
