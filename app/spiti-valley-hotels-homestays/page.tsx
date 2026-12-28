@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
+import StayTable from '@/components/StayTable';
 import { ArrowUpRight, Check, MapPin, Star, Mountain, Coffee, Wifi, Thermometer } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -48,6 +49,18 @@ export default function SpitiHotelsPage() {
                         Find Your Stay <ArrowUpRight className="w-4 h-4" />
                     </Link>
                 </div>
+            </section>
+
+            {/* Answer first */}
+            <section className="pt-16 pb-4 px-6 container mx-auto max-w-5xl">
+                <p className="text-xl md:text-2xl text-white/85 leading-relaxed mb-4">
+                    In Kaza we book <Link href="/hotels/palvey" className="text-[var(--gold-accent)] hover:underline">Hotel Palvey</Link> (12 rooms, open in summer only)
+                    and <Link href="/hotels/delek-house" className="text-[var(--gold-accent)] hover:underline">Delek House</Link> (12 rooms plus a group stay with a shared kitchen),
+                    both in town and a short walk from the market. In winter, reach Spiti from Shimla through Kinnaur; the Manali side over Kunzum Pass closes from about December to June.
+                </p>
+                <p className="text-white/40 text-sm mb-8">Updated December 2026 by the Himalayan Discovery team in Kalpa.</p>
+                <StayTable hotels={hotels.filter((h) => h.location === 'Kaza')} />
+                <p className="text-white/50 mt-6 text-sm">Planning the drive? See the <Link href="/kinnaur-spiti-road-status" className="text-[var(--gold-accent)] underline">Kinnaur and Spiti road status</Link>.</p>
             </section>
 
             {/* Introduction SEO Content */}

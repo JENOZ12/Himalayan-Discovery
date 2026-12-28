@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
+import StayTable from '@/components/StayTable';
 import { ArrowUpRight, Mountain, Trees } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -24,6 +25,18 @@ export default function RakchhamPage() {
                     <h1 className="text-4xl md:text-6xl font-serif text-white mb-4">Stays in Rakchham</h1>
                     <p className="text-[var(--gold-accent)] uppercase tracking-widest text-sm">The Hidden Jewel of Baspa Valley</p>
                 </div>
+            </section>
+
+            {/* Answer first */}
+            <section className="pt-16 pb-4 px-6 container mx-auto max-w-5xl">
+                <p className="text-xl md:text-2xl text-white/85 leading-relaxed mb-4">
+                    In Rakchham we book <Link href="/hotels/rupin-river-view" className="text-[var(--gold-accent)] hover:underline">Hotel Legendary Rupin River View</Link>, with
+                    16 rooms including a family suite and a 4-bed room, and <Link href="/hotels/shambhu-lodge" className="text-[var(--gold-accent)] hover:underline">The Shambhu Lodge</Link>, a
+                    smaller stone-and-timber lodge with a group stay and shared kitchen. Rakchham sits on the Baspa river between Sangla and Chitkul, a good base for an early drive to Chitkul.
+                </p>
+                <p className="text-white/40 text-sm mb-8">Updated December 2026 by the Himalayan Discovery team in Kalpa.</p>
+                <StayTable hotels={hotels.filter((h) => h.location === 'Rakchham')} />
+                <p className="text-white/50 mt-6 text-sm">Planning the drive? See the <Link href="/kinnaur-spiti-road-status" className="text-[var(--gold-accent)] underline">Kinnaur and Spiti road status</Link>.</p>
             </section>
 
             <section className="py-20 px-6 container mx-auto">

@@ -2,10 +2,11 @@ import { Metadata } from 'next';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
+import StayTable from '@/components/StayTable';
 import { ArrowUpRight, Check, MapPin, Landmark } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: 'Best Hotels in Sarahan near Bhimakali Temple | 2025 Guide',
+    title: 'Hotels in Sarahan near Bhimakali Temple: Sarahan Inn and Route Tips',
     description: 'Find the best hotels in Sarahan, Himachal Pradesh. Stay near the famous Bhimakali Temple with majestic views of Shrikhand Mahadev peak.',
     keywords: ['Hotels in Sarahan', 'Sarahan Inn', 'Bhimakali Temple Stay', 'Hotels near Jeori', 'View of Shrikhand Mahadev'],
     alternates: { canonical: '/hotels-in-sarahan-near-bhimakali-temple' },
@@ -25,6 +26,18 @@ export default function SarahanPage() {
                     <h1 className="text-4xl md:text-6xl font-serif text-white mb-4">Hotels in Sarahan</h1>
                     <p className="text-[var(--gold-accent)] uppercase tracking-widest text-sm">Gateway to Kinnaur</p>
                 </div>
+            </section>
+
+            {/* Answer first */}
+            <section className="pt-16 pb-4 px-6 container mx-auto max-w-5xl">
+                <p className="text-xl md:text-2xl text-white/85 leading-relaxed mb-4">
+                    For a night in Sarahan we book <Link href="/hotels/sarahan-inn" className="text-[var(--gold-accent)] hover:underline">Hotel Sarahan Inn</Link>: 27 rooms
+                    in three categories plus dormitory beds that suit drivers, and a rooftop terrace with valley views. Sarahan is about
+                    85 km before Kalpa, which makes it the usual overnight stop on the drive from Shimla into Kinnaur.
+                </p>
+                <p className="text-white/40 text-sm mb-8">Updated December 2026 by the Himalayan Discovery team in Kalpa.</p>
+                <StayTable hotels={hotels.filter((h) => h.location === 'Sarahan')} />
+                <p className="text-white/50 mt-6 text-sm">Planning the drive? See the <Link href="/kinnaur-spiti-road-status" className="text-[var(--gold-accent)] underline">Kinnaur and Spiti road status</Link>.</p>
             </section>
 
             <section className="py-20 px-6 container mx-auto">
