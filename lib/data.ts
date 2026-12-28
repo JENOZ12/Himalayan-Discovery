@@ -422,7 +422,7 @@ export const hotels: Hotel[] = [
     },
     {
         id: "rupin-river-view",
-        name: "HOTEL RUPIN RIVER VIEW",
+        name: "HOTEL LEGENDARY RUPIN RIVER VIEW",
         location: "Rakchham",
         type: "PREMIUM",
         price: "On Request",
