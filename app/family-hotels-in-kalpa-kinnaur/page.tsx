@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     title: 'Family Friendly Hotels in Kalpa | Safe & Comfortable Stays',
     description: 'Planning a family trip to Kinnaur? Check out our list of family-friendly hotels in Kalpa offering large rooms, hot water, and home-like food.',
     keywords: ['Family Hotels Kalpa', 'Hotels for kids Kinnaur', 'Safe hotels in Kalpa', 'Him Paradise Kalpa'],
-    alternates: { canonical: 'https://himalayandiscovery.com/family-hotels-in-kalpa-kinnaur' },
+    alternates: { canonical: '/family-hotels-in-kalpa-kinnaur' },
 };
 
 export default function FamilyKalpaPage() {

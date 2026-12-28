@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     title: 'Hotels with Best Kinner Kailash View | Kalpa & Reckong Peo',
     description: 'Don\'t miss the sunrise over Kinner Kailash. Stay at these top-rated hotels in Kalpa offering direct views of the holy peaks.',
     keywords: ['Kinner Kailash View Hotels', 'Kalpa Sunrise View', 'Best view hotels Kinnaur'],
-    alternates: { canonical: 'https://himalayandiscovery.com/hotels-with-kinner-kailash-view' },
+    alternates: { canonical: '/hotels-with-kinner-kailash-view' },
 };
 
 export default function PeakViewPage() {

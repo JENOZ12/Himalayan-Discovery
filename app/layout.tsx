@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import CustomCursor from "@/components/CustomCursor";
 
 import Navbar from "@/components/Navbar";
+import { SITE_URL, BUSINESS } from "@/lib/site";
 
 const roboto = Roboto({
   variable: "--font-roboto",
@@ -22,12 +23,12 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://himalayadiscovery.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Himalayan Discovery | Uncharted Adventures in Spiti & Kinnaur",
+    default: "Himalayan Discovery Kalpa | Hotels, Homestays & Tours in Kinnaur and Spiti",
     template: "%s | Himalayan Discovery"
   },
-  description: "Explore the uncharted beauty of the Himalayas. Premium 4x4 expeditions, trekking, and cultural tours in Spiti, Kinnaur, and luxury Himalayan stays.",
+  description: "Kalpa-based travel company for Kinnaur and Spiti: hand-picked hotels and homestays in Kalpa, Sangla, Rakchham, Sarahan and Kaza, plus road trips and 4x4 tours. Call +91 97362 85518.",
   keywords: ["Spiti Valley Tour", "Kinnaur Road Trip", "Himalayan 4x4 Expedition", "Luxury Travel Himalayas", "Kaza Tours", "Chandratal Lake Camping", "Sangla Valley Guide"],
   authors: [{ name: "Himalayan Discovery Team" }],
   creator: "Himalayan Discovery",
@@ -40,14 +41,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Himalayan Discovery | Premium Himalayan Expeditions",
     description: "Join the most immersive 4x4 road trips and trekking adventures in Spiti and Kinnaur. Experience luxury in the wilderness.",
-    url: 'https://himalayadiscovery.com',
+    url: SITE_URL,
     siteName: 'Himalayan Discovery',
     images: [
       {
-        url: '/hero/spiti-og.jpg', // Ensure this exists or fallback to a general hero
-        width: 1200,
-        height: 630,
-        alt: 'Himalayan Discovery Expedition',
+        url: '/hero/spiti.png',
+        width: 1024,
+        height: 1024,
+        alt: 'Spiti Valley road trip with Himalayan Discovery',
       },
     ],
     locale: 'en_US',
@@ -57,12 +58,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Himalayan Discovery',
     description: 'Uncharted Adventures in the Himalayas. Premium Tours & Stays.',
-    images: ['/hero/spiti-og.jpg'], // Same as OG
+    images: ['/hero/spiti.png'],
   },
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
-    apple: '/apple-touch-icon.png',
+    apple: '/logo.jpg',
   },
   alternates: {
     canonical: '/',
@@ -89,14 +90,22 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Organization",
-              "name": "Himalayan Discovery",
-              "url": "https://himalayadiscovery.com",
-              "logo": "https://himalayadiscovery.com/logo.jpg",
+              "@type": "TravelAgency",
+              "@id": `${SITE_URL}/#organization`,
+              "name": BUSINESS.name,
+              "alternateName": BUSINESS.alternateName,
+              "url": `${SITE_URL}/`,
+              "logo": `${SITE_URL}/logo.jpg`,
+              "image": `${SITE_URL}/hero/spiti.png`,
+              "telephone": BUSINESS.telephone,
+              "email": BUSINESS.email,
+              "address": { "@type": "PostalAddress", ...BUSINESS.address },
+              "areaServed": ["Kinnaur", "Spiti Valley", "Kalpa", "Sangla", "Chitkul", "Kaza", "Himachal Pradesh"],
               "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "+91 97362 85518",
-                "contactType": "customer service"
+                "telephone": BUSINESS.telephone,
+                "contactType": "reservations",
+                "availableLanguage": ["English", "Hindi"]
               }
             })
           }}

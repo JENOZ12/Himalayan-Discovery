@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     title: 'Best Homestays in Rakchham | Stays near Chitkul',
     description: 'Experience the serenity of Rakchham village. Located between Sangla and Chitkul, our homestays offer river views and dense pine forest trails.',
     keywords: ['Rakchham Homestay', 'Hotels near Chitkul', 'Sangla Valley Stays', 'River View Hotels Kinnaur', 'Shambhu Lodge Rakchham'],
-    alternates: { canonical: 'https://himalayandiscovery.com/homestays-in-rakchham-kinnaur' },
+    alternates: { canonical: '/homestays-in-rakchham-kinnaur' },
 };
 
 export default function RakchhamPage() {

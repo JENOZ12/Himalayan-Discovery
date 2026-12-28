@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     title: 'Hotels on Shimla to Spiti Route | Road Trip Stays',
     description: 'Planning a road trip to Spiti? Here is a guide to the best hotels for your night stops in Sarahan, Kalpa, Nako, and Kaza.',
     keywords: ['Shimla to Spiti Hotels', 'Sarahan to Kalpa Stays', 'Spiti Road Trip Accommodation', 'Circuit Hotels'],
-    alternates: { canonical: 'https://himalayandiscovery.com/shimla-to-spiti-road-trip-hotels' },
+    alternates: { canonical: '/shimla-to-spiti-road-trip-hotels' },
 };
 
 export default function RoadTripPage() {

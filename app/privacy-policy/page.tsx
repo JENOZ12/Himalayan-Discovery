@@ -1,3 +1,11 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: 'Privacy Policy',
+    description: 'How Himalayan Discovery collects and uses the details you share when you enquire or book.',
+    alternates: { canonical: '/privacy-policy' },
+};
+
 export default function PrivacyPolicy() {
     return (
         <main className="min-h-screen bg-[var(--background)] text-white">

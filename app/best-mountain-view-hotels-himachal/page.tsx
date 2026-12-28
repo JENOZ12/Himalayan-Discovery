@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     title: 'Best Mountain View Hotels in Himachal | Kinnaur & Spiti',
     description: 'Wake up to snow-capped peaks. Explore our selection of hotels with the best mountain views in Kinnaur and Spiti Valley.',
     keywords: ['Mountain View Hotels', 'Hotels with view of Kinner Kailash', 'Scenic Hotels Himachal', 'Sarahan Inn View'],
-    alternates: { canonical: 'https://himalayandiscovery.com/best-mountain-view-hotels-himachal' },
+    alternates: { canonical: '/best-mountain-view-hotels-himachal' },
 };
 
 export default function MountainViewPage() {

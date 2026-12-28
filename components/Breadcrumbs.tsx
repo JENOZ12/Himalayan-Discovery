@@ -7,7 +7,7 @@ import { ChevronRight, Home } from 'lucide-react';
 export default function Breadcrumbs({ className = "" }: { className?: string }) {
     const paths = usePathname();
     const pathNames = paths.split('/').filter(path => path);
-    const baseUrl = 'https://himalayadiscovery.com';
+    const baseUrl = 'https://www.himalayadiscovery.com';
 
     const schema = {
         "@context": "https://schema.org",

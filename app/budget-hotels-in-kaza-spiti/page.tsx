@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     title: 'Budget Hotels in Kaza | Affordable Stays in Spiti',
     description: 'Find clean, comfortable and affordable hotels in Kaza. Perfect for backpackers and road trippers looking for value in Spiti Valley.',
     keywords: ['Budget Hotels Kaza', 'Cheap stays Spiti', 'Hostels in Kaza', 'Hotel Palvey'],
-    alternates: { canonical: 'https://himalayandiscovery.com/budget-hotels-in-kaza-spiti' },
+    alternates: { canonical: '/budget-hotels-in-kaza-spiti' },
 };
 
 export default function KazaBudgetPage() {
