@@ -38,7 +38,7 @@ export default function WinterPage() {
                     {winterHotels.map(hotel => (
                         <div key={hotel.id} className="bg-[#1a1a1a] p-6 rounded-xl border border-white/5">
                             <div className="h-48 rounded-lg overflow-hidden mb-6">
-                                <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" referrerPolicy="no-referrer" />
+                                <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" referrerPolicy="no-referrer" />
                             </div>
                             <h3 className="text-xl font-serif text-white mb-2">{hotel.name}</h3>
                             <p className="text-white/40 text-sm mb-6">Location: {hotel.location}</p>

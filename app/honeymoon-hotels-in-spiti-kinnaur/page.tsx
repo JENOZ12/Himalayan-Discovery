@@ -31,7 +31,7 @@ export default function HoneymoonPage() {
                 <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
                     {romanticHotels.map(hotel => (
                         <div key={hotel.id} className="relative group overflow-hidden rounded-3xl aspect-[4/5]">
-                            <img src={hotel.image} alt={hotel.name} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" referrerPolicy="no-referrer" />
+                            <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" referrerPolicy="no-referrer" />
                             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent flex flex-col justify-end p-8">
                                 <h3 className="text-3xl font-serif text-white mb-2">{hotel.name}</h3>
                                 <p className="text-white/80 mb-4">{hotel.location}</p>

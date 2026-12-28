@@ -35,7 +35,7 @@ export default function RoadTripPage() {
                             <span className="block text-white/30 font-mono text-xs uppercase tracking-widest mb-2">Stop {index + 1}: {hotel.location}</span>
 
                             <div className="bg-[#0f0f0f] p-6 rounded-2xl border border-white/10 hover:border-white/30 transition-colors flex flex-col md:flex-row gap-6">
-                                <img src={hotel.image} alt={hotel.name} className="w-24 h-24 rounded-lg object-cover" referrerPolicy="no-referrer" />
+                                <img src={hotel.image} alt={hotel.imageAlt || hotel.name} className="w-24 h-24 rounded-lg object-cover" referrerPolicy="no-referrer" />
                                 <div>
                                     <h3 className="text-xl font-serif text-white mb-2">{hotel.name}</h3>
                                     <p className="text-white/60 text-sm mb-4 max-w-xl">{hotel.description}</p>

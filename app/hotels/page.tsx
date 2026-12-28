@@ -174,7 +174,7 @@ export default function HotelsPage() {
 
                                         <img
                                             src={hotel.image}
-                                            alt={hotel.name}
+                                            alt={hotel.imageAlt || hotel.name}
                                             referrerPolicy="no-referrer"
                                             className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                                         />

@@ -24,10 +24,14 @@ export interface Hotel {
     price: string;
     rating: number;
     image: string;
+    /** Describes the cover photo for screen readers and image search. */
+    imageAlt?: string;
     description: string;
     features?: string[];
     policies?: string[];
     gallery?: string[];
+    /** One description per gallery photo, same order as gallery. */
+    galleryAlts?: string[];
 }
 
 // Helper to generate multiple images
@@ -213,21 +217,30 @@ export const hotels: Hotel[] = [
         type: "PREMIUM",
         price: "On Request",
         rating: 4,
-        image: "https://lh3.googleusercontent.com/pw/AP1GczMuwlga2kaM42hj9Fftjav8_eFHoSu94YIS8aZxnYEnLXrogQLSAaKfSkBQtirjBb4keLiNhi7qu7qvCgoGyVA11a0vs93MFuKc7sjaYBZH_0LMnyQ=w477-h358-no",
+        image: "/images/hotels/hotel-sarahan-inn/01.webp",
+        imageAlt: "Hotel Sarahan Inn, a four-storey hotel on the hillside road into Sarahan",
         description: "Breathtaking mountain views, in-house restaurant, and cozy rooms. Wake up to the majestic Shrikhand Mahadev peak directly from your window.",
         features: ["Mountain View", "Family Friendly", "Free WiFi", "Restaurant", "Hot Water", "Parking"],
         policies: ["Check-in: 12 PM", "Check-out: 11 AM", "No Pets"],
         gallery: [
-            "https://lh3.googleusercontent.com/pw/AP1GczMuwlga2kaM42hj9Fftjav8_eFHoSu94YIS8aZxnYEnLXrogQLSAaKfSkBQtirjBb4keLiNhi7qu7qvCgoGyVA11a0vs93MFuKc7sjaYBZH_0LMnyQ=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOWbTcqtyJR-_lTqKXZiGgVWqIOdSLNuZwlw-kY2sk5Ix4o3hdDvJBugCfuF4KZvEWumv6t1_vGL1geUYR_s9QBiB6vKQQNJAvoCzCdJorLeyiCRNA=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczONUI1F_9EoZXM8mfKN-mlwLzWcHq5_SLkQYaxmPoZLR1WstpWQ0bm-8UPw5MXrabb_Nvguw9Hu9YO5a3pNwMrhGzfhEuPZU7XFB_fOwUzvVaQzpwU=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOjaADlOrZrH0uPm-Jcka9avKvlqaQ16CTip3wVOpxNu5b84fczEOTueyHmxPC48NSAuPknt_-rEZqJpNKJGl0T1A0p_XtpETak8mxtKWS3b9kyL5U=w429-h322-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPO_W2knpqyQYNSRnRQny362gvYEHz4fSrnDyZ_mdFUXqCW6PFk3USpYVX_8PCtPKTOv49AYKjYrzOavA-YiFD62_RVG3i4-8QKCrX8RKYvhnZA1IE=w429-h322-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczO_iZZZV8v4BGxfPFTKmEX-oml6hg55fX0sxC9DbRT4aCwYAMuJYweSM3snv4Xf_klsYKawdrgPMVp2e4HbIZZ7P-dVo-9ve46wfB-lLVn0akJk7Gg=w572-h322-k-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMy5CbXcY8G8J24QSYtI5vnwpdFyGB6D9MEyztMXUHAZpGAk0cjQNKtF5IyiRKULSn2rQcgOfEahaCnhWSFzOER88m7hCE2FfzndQgYDLYlBDAD4hA=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPtgVxwSKJLc_6Qo-0posXHjFrOVqKEGgA1bWNhvC_NRO5Bs9JaJWT45y0HB0buHjsceq69PZ8VGyCm5J_uhSlmEbzT56iXXhCfkBYFRD5A2LgNb8M=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMf44WO3F0XUBdLlHJH1294uImmRk4D3zkal22BQ7Zy2RsF00e7ucOEfoBytsDIZv6kn90v3z57vL3t-5fEUR_0KgPXW5GdiG_Bx7QC8_544UXZc0w=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczN1WA7prKclCBaHcQzkIDKT09XXekE0jSViCDBwWRYkVZsBy8Uug2ZzNipE8dntE8JtmdOaNe-fDHiUnmJqz-67CP9zuBFR9_BEaFUhmU6Jhu3-Li0=w493-h370-no"
+            "/images/hotels/hotel-sarahan-inn/01.webp",
+            "/images/hotels/hotel-sarahan-inn/02.webp",
+            "/images/hotels/hotel-sarahan-inn/03.webp",
+            "/images/hotels/hotel-sarahan-inn/04.webp",
+            "/images/hotels/hotel-sarahan-inn/05.webp",
+            "/images/hotels/hotel-sarahan-inn/06.webp",
+            "/images/hotels/hotel-sarahan-inn/07.webp",
+            "/images/hotels/hotel-sarahan-inn/08.webp"
+        ],
+        galleryAlts: [
+            "Hotel Sarahan Inn, a four-storey hotel on the hillside road into Sarahan",
+            "Terrace with flower pots above a deep green valley",
+            "Cloud filling the valley below Sarahan at dawn",
+            "Rooftop terrace with tables, prayer flags and mountain views",
+            "Super Deluxe room with a carved bed and rug",
+            "Wood-panelled dining hall with guests at dinner",
+            "Deluxe room with a sitting corner and TV",
+            "Pine-panelled reception and lobby"
         ]
     },
 
@@ -238,21 +251,28 @@ export const hotels: Hotel[] = [
         type: "PREMIUM",
         price: "On Request",
         rating: 5,
-        image: "https://lh3.googleusercontent.com/pw/AP1GczNVL0AFerFlrke3LciFqnvfp54kudgEclrZigG6JP7wpflSuSrh4RZmhx62U1wGuaCVc1YU1HECIVlh0M8ciLwJHuvdPdZxdSv1wJulBQbLG7LFTw4=w236-h315-no",
+        image: "/images/hotels/white-nest.webp",
+        imageAlt: "Hotel White Nest in Kalpa under fresh winter snow",
         description: "Central location with stunning views of the holy Kinner Kailash peak. Experience luxury in the lap of the Himalayas with wooden interiors.",
         features: ["Mountain View", "Family Friendly", "Kinner Kailash View", "Premium Rooms", "Central Location", "Led TV", "Room Service"],
         policies: ["Couples Friendly", "No Smoking in Rooms"],
         gallery: [
-            "https://lh3.googleusercontent.com/pw/AP1GczNVL0AFerFlrke3LciFqnvfp54kudgEclrZigG6JP7wpflSuSrh4RZmhx62U1wGuaCVc1YU1HECIVlh0M8ciLwJHuvdPdZxdSv1wJulBQbLG7LFTw4=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczNocx4P641JpWaTHFqkEvYEumzh6oGscgoyd_gQKlcTNzxsN_ooyOwkftO_pbiEIVRznMY2DPTLi_ZZLAupF1jNDpxq1TDzaDYdKlhBREX3EiKF3JI=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOqVFRG3Vh_KzL9eDjbzThhA8SaGs7CT0oWwaBYqJdVbQU4kMgwgsCx6eC0zH6S7DjS_HNjBnAQSkz5q3vhVlTXDZasgfSW4Lg5nrtLMx0E_RAjn6I=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMJRV7HvVjRKDl2ynQvPf63nSX_1Z8ZmHUjEw9u8Cbk6XhIhuiSWEbf5y_aB_v7TnuPzEtJmLtjrUyUIdm1UQXr48izEm-U4sPRqKOKm0gUgYkHuCE=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczN4pYCIr_tju1VxgUqn1AaV9k-oB-47OH7BSh7SsofUwZCT-zjA4VWzVuDZzpeb3qTVVttJ5YfOMaeqlbMNBuvyBAiIvWI9yPMLSlA665TcFgQFPkE=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPFHO8LLhnGPPH_LGaE3wfXqUEMCMSzbbHenbeeYZigyC-sfRmb5zXb9pK1S0lb7PrCIvGLtcf37pHE0eY51BI6vpT-Uf--v1HV29LAAxfQ8ZGrsZQ=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMsbhoHOGIhgCrlgbkuUz8qDFAyuJER0nDU8MWkFr84GrMvbf9Ti3kHtVa0_B6ivlmE2TqkkiG86_Hjx_vNWrXczC6rQeU8_IlDRz82UPnS7tLiXNc=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOHC6X48nokbWjEG4FGhcagzspkVTvqwDXRDDES988Q0oxHoiNt8UjAzqZPxrXeRVpLPfV9AaR0G1UcuOJbsPkYMHPNuHlWOC93KPVedajz4m87mTs=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPijJYHrObdmF9MzUcSrQ6ElWbVXBUqWkhaEiH4Aa1zxrIWMoLKD3lyWPixln2Ll3LhLel_0oGaInv4cL_clY-WZBeAAbE8rrQSweNIzChZiI8Y4cc=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMCg9JapFM_aLfV_hjjFu37-pQa-jDahicmNyfZ6ydT-iF4tUHm48s_vsLh7Mwf4CrEagF_nV2UohrHXv6VXn2kDe_UlN0_NaCaBD8dpDCdY6NBAn0=w236-h315-no"
+            "/images/hotels/white-nest.webp",
+            "/images/hotels/hotel-white-nest-kalpa/01.webp",
+            "/images/hotels/hotel-white-nest-kalpa/02.webp",
+            "/images/hotels/hotel-white-nest-kalpa/03.webp",
+            "/images/hotels/hotel-white-nest-kalpa/04.webp",
+            "/images/hotels/hotel-white-nest-kalpa/05.webp",
+            "/images/hotels/hotel-white-nest-kalpa/06.webp"
+        ],
+        galleryAlts: [
+            "Hotel White Nest in Kalpa under fresh winter snow",
+            "Family room with a sofa and two beds at Hotel White Nest",
+            "Super Deluxe room panelled in pine",
+            "Deluxe double room with a wooden bed",
+            "Double room with a Kinnauri rug",
+            "Room with a carved wooden headboard",
+            "Twin room at Hotel White Nest"
         ]
     },
     {
@@ -262,21 +282,28 @@ export const hotels: Hotel[] = [
         type: "BUDGET",
         price: "On Request",
         rating: 4,
-        image: "https://lh3.googleusercontent.com/pw/AP1GczPCRLs8YowDdKfXzAYcbmrSGzGFbUU07XZ01tnYJCIHdPheRHgYvAHhgRKxdF4xS9VGPCmqsTsfXJ-HxphEdXaezbdpeddxamBw8-DGqOg-GOBCxtQ=w477-h358-no",
+        image: "/images/hotels/hotel-him-paradise-kalpa/01.webp",
+        imageAlt: "Deluxe room at Hotel Him Paradise with a pine-and-brick wall",
         description: "Perfect for families, featuring a restaurant and 24/7 assistance. Enjoy the warm hospitality and delicious local cuisine.",
         features: ["Budget Friendly", "Family Friendly", "Restaurant", "24/7 Assistance", "Power Backup"],
         policies: ["Children Welcome", "Extra Bed Available"],
         gallery: [
-            "https://lh3.googleusercontent.com/pw/AP1GczPCRLs8YowDdKfXzAYcbmrSGzGFbUU07XZ01tnYJCIHdPheRHgYvAHhgRKxdF4xS9VGPCmqsTsfXJ-HxphEdXaezbdpeddxamBw8-DGqOg-GOBCxtQ=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPsu-fdoYSKtirQ9u4KZ7-UNYG-sMjifa5Y174H_DLwdhP-rrNmqjRE22nKxafmATMc-6y2pgjSUqKbtbZQo_9JxnWwDZLJPRdI7vnqM8sc5yWORFk=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPow9WVXRlHDlamGjyp-_lP4L-TF9wdKr0lSnz_vNfMn8Z8an4oo7bpevmz8OQrAfMXjLrOrLZReIQYH_bIy7zkrOLQjPuPUPeUatCV-4VpN3s3YsU=w477-h358-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMFu_L-0jySI8_xuTShPVFsIjnrMOU7qAujn2MJIAEyknd2acpLT22vLVQGlsOVB4LUZvN2iA4GqjTvuK4X_8xZH78leiQ_KpHa5yfiVVVODPz6u2c=w478-h363-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMtdIL1HRkKRPG9HLsuRkF8HPYR6BIAEugcAoKFYNaXOSnge7TbB25p-pXZcF5tALkKdg21he0Yo2K5VXnbWOodS3KEBNUl0GWkoQzgmGDVS4RF0zI=w478-h363-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPVhVzZ2s1pYA9eH8-U2b-CygbBhMOclmwoTh9kZNHYrEEfF8pUfsZzYT80BRpdANYg3E6WbmWECC9DAdjTjmBq1N2gcfRF-YzxhcrhT1l4iGLzG-A=w201-h363-k-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczN1ha26smMA-uZzoF9DA8I7iCt85zgXwlay4qlVi8-h-PJnf2dsYp_17jRGdYA6p-8DTYIliYuF7QR6tvp7ruPAwW8AfX3NXs6_QG4gqLqyN5qJijE=w269-h363-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPPtVP2Vqai8wSa_S7r4DyYL_QmKwKyOBcq0N19hlETg1gh2WIxRDNcnSYdBMDs1ZxeQNdF7udNztKl-TEP9xF-0cONoP-Ty6V5Vlw67WgrWWj5G5k=w438-h328-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOeLiR4wrBWyZV0k6tFFVlAlA0daSGoxG5brxd_jz5mp6td34TE5oUwrSn0rKCcLEd6w28caD3rANqiv67nJJ3ihj01iMBM1omEqWyZuwEpjdfpRDE=w246-h328-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOyBTcYbhAG1blkb_hy4C_o6dcAEWPOpaWcn4_pE6IspsUTZx012qMY4DLWjk8x6Qe9RZzddVAnqwn183pXGEdZK6sEhZTW97Qh90r-hsNfMfESFdQ=w246-h328-no"
+            "/images/hotels/hotel-him-paradise-kalpa/01.webp",
+            "/images/hotels/him-paradise.webp",
+            "/images/hotels/hotel-him-paradise-kalpa/02.webp",
+            "/images/hotels/hotel-him-paradise-kalpa/03.webp",
+            "/images/hotels/hotel-him-paradise-kalpa/04.webp",
+            "/images/hotels/hotel-him-paradise-kalpa/05.webp",
+            "/images/hotels/hotel-him-paradise-kalpa/06.webp"
+        ],
+        galleryAlts: [
+            "Deluxe room at Hotel Him Paradise with a pine-and-brick wall",
+            "Hotel Him Paradise in Kalpa at night with snow at its entrance",
+            "Double bed against pine panelling",
+            "Classic room with a carved headboard",
+            "Room with warm wood and turquoise walls",
+            "Room with a built-in desk and TV",
+            "Wide view of a Classic room"
         ]
     },
     {
@@ -286,21 +313,28 @@ export const hotels: Hotel[] = [
         type: "BUDGET",
         price: "On Request",
         rating: 4,
-        image: "https://lh3.googleusercontent.com/pw/AP1GczPOMNvvlCQuENYtfNz3Ta8mCHrOsaifg2TbuU3h6pYZpp4oNedVB9rl8-WRC445tz7nHgSzsVius2eWUZqZ5JHb6Y9gJ6qW8Do3CwbVVFOxQ8uh_7s=w225-h300-no",
+        image: "/images/hotels/hotel-royal-voyages-kalpa/01.webp",
+        imageAlt: "The Kinner Kailash range rising above the clouds from a Hotel Royal Voyages balcony",
         description: "Comfortable balcony rooms with hot water and a dedicated travel desk. Arranging your local sightseeing tours right from the reception.",
         features: ["Budget Friendly", "Balcony Rooms", "Hot Water", "Travel Desk", "Car Rental"],
         policies: ["Check-in: 12 PM", "Check-out: 12 PM"],
         gallery: [
-            "https://lh3.googleusercontent.com/pw/AP1GczPOMNvvlCQuENYtfNz3Ta8mCHrOsaifg2TbuU3h6pYZpp4oNedVB9rl8-WRC445tz7nHgSzsVius2eWUZqZ5JHb6Y9gJ6qW8Do3CwbVVFOxQ8uh_7s=w225-h300-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczNGo_wKV7p81oYTSeLeeYPY2kOypN5rJr_kkck9_DTMKneOBr_T72_0CvVHBZ3_U4eTlj07XT4IoYaydbXV6lKBLRwk5KFLVt-pkL_eZXt0kGrZnlM=w400-h300-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczNMnrEXFiiiihKoWs4e91Df-8WwD7pAP7Bb4wuY-YIWoVUCkxr4g3_HmaQrWYaMRkF45isoi8aT74LTX0dUIVjfzMD9j34sTaxRngJJNYiL0rSCuMo=w400-h300-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOeqTlaYnq_vp5R7myocfFkuAXm5I9jAS_JTpei8QUY55nM27Hl4xG2yZLP6jofPXccV0vMebYJ7OwJGwoXFB6l0w42URE650nQkQcdJOx_H2M-IPs=w400-h300-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOT7DkWmwGksHTmia0MLcZuFO-Ii5544I0D_9XTgKXN3zPbWmhjmz6VOfkr303yJGcX3EeXI8jXIN6WkDeRVtRzyevZkG8IEwc5ZJ_B9xg86VYS_HM=w572-h303-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOFgEwzeQzvRF9nQ3fWi6b9DlpHZNPeIjzy05-9F1h4oSxwlpsdqHRWAZ4-nzgqgSH3ns2PObpyqQmzkTw_PgUHVbPrAEj_HUn5SAZl3Pxbxkhai0g=w226-h303-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMHjXKWWmtColNCIZ6N3z7aQUBu0dhd2zJUfsj-ziTM4tm2kl8CTnGOOY6gvuHkI58ioc-jb0bRIXOFscoyz6gNi0gd93PUQkrVcDi-dDvpkiz_rRc=w226-h303-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczNguRZ4VsxtwPnP-sxsYWYLWSqHu6xVaQn7h2mTXzoOQv_cCqCdRlETMuL0Y5DNQI-A2aM2q27cq3DiYI3Waat28eRFnSHpBw4vySaXmOnVFIBLlMM=w402-h303-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczM48A-68fz3hnHlmdWmItzoxbPnIqjmI6JZZByldEtpRxbnoXes3CgTpuQ5Up2wbJzZuY4vBlGHMnGLoW8PbvPuVGGDClqFv9qrgYFuau3BzFWXbNY=w225-h300-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczM3nuh_2yyWkOPDc1UGYgH6mxCLY4qo-iTN0Erpb6ZpGU-nnEzdgdgOPqA1DldnFwCAO4Q8Wgb45O5o5VTG-NNFrxdDZyoOEuBF5YsnmV4Czo5g2QQ=w400-h300-no"
+            "/images/hotels/hotel-royal-voyages-kalpa/01.webp",
+            "/images/hotels/hotel-royal-voyages-kalpa/02.webp",
+            "/images/hotels/hotel-royal-voyages-kalpa/03.webp",
+            "/images/hotels/hotel-royal-voyages-kalpa/04.webp",
+            "/images/hotels/hotel-royal-voyages-kalpa/05.webp",
+            "/images/hotels/hotel-royal-voyages-kalpa/06.webp",
+            "/images/hotels/hotel-royal-voyages-kalpa/07.webp"
+        ],
+        galleryAlts: [
+            "The Kinner Kailash range rising above the clouds from a Hotel Royal Voyages balcony",
+            "A balcony chair facing the peaks at dawn",
+            "Buffet counter in the hotel's dining hall",
+            "Dining hall with wooden tables and wide windows",
+            "Room with a wall of windows onto the mountains",
+            "Deluxe double room at Hotel Royal Voyages",
+            "Room with twin windows and a writing desk"
         ]
     },
     {
@@ -310,14 +344,24 @@ export const hotels: Hotel[] = [
         type: "PREMIUM",
         price: "On Request",
         rating: 4.5,
-        image: "https://lh3.googleusercontent.com/p/AF1QipNxxhM-QvRj6qF3Z2J6y8P8v9qR_J5Q5Q5Q5Q5Q=s1360-w1360-h1020",
+        image: "/images/hotels/legendary-rupin-river-view-rakchham/01.webp",
+        imageAlt: "Rakchham's orchards and the Sangla valley under winter snow, seen from the hotel",
         description: "Situated right on the banks of the Baspa river, offering the best uninterrupted views of the valley. Famous for its wooden architecture and balcony views.",
         features: ["River View", "Balconies", "Bonfire", "Garden", "Parking"],
         policies: ["Couples Welcome", "Breakfast Included"],
         gallery: [
-            "https://lh3.googleusercontent.com/p/AF1QipNxxhM-QvRj6qF3Z2J6y8P8v9qR_J5Q5Q5Q5Q5Q=s1360-w1360-h1020",
-            "https://lh3.googleusercontent.com/p/AF1QipM-1234-placeholder-image-for-gallery-1=s1360-w1360-h1020",
-            "https://lh3.googleusercontent.com/p/AF1QipM-1234-placeholder-image-for-gallery-2=s1360-w1360-h1020"
+            "/images/hotels/legendary-rupin-river-view-rakchham/01.webp",
+            "/images/hotels/legendary-rupin-river-view-rakchham/02.webp",
+            "/images/hotels/legendary-rupin-river-view-rakchham/03.webp",
+            "/images/hotels/legendary-rupin-river-view-rakchham/04.webp",
+            "/images/hotels/legendary-rupin-river-view-rakchham/05.webp"
+        ],
+        galleryAlts: [
+            "Rakchham's orchards and the Sangla valley under winter snow, seen from the hotel",
+            "Hotel Legendary Rupin River View, a red-roofed hotel below snow peaks and pine forest in Rakchham",
+            "The hotel's front under fresh snow",
+            "The Sangla valley and the Baspa river below Rakchham",
+            "Restaurant with tall windows onto the forest"
         ]
     }, {
         id: "shambhu-lodge",
@@ -326,21 +370,22 @@ export const hotels: Hotel[] = [
         type: "PREMIUM",
         price: "On Request",
         rating: 4,
-        image: "https://lh3.googleusercontent.com/pw/AP1GczN7qq716YLTvhZ0KesCI-uokAqPnkOXjpr6GI6l1Hs1TQ09vD9H3D-NCmE2VAkF3Iit8VfptMGlFFVErh7-D42WLxXAD2vAKDQspejR_vLOSweVGow=w481-h314-no",
+        image: "/images/hotels/the-shambhu-lodge-rakchham/01.webp",
+        imageAlt: "The Shambhu Lodge, a stone-and-timber lodge in Rakchham under mountain cloud",
         description: "A warm and welcoming lodge in the beautiful village of Rakchham. Experience the local culture and hospitality.",
         features: ["Mountain View", "Family Friendly", "Valley View", "Home Cooked Food", "Cozy Rooms", "Parking"],
         policies: ["Cash Only"],
         gallery: [
-            "https://lh3.googleusercontent.com/pw/AP1GczN7qq716YLTvhZ0KesCI-uokAqPnkOXjpr6GI6l1Hs1TQ09vD9H3D-NCmE2VAkF3Iit8VfptMGlFFVErh7-D42WLxXAD2vAKDQspejR_vLOSweVGow=w481-h314-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczP6yif9c3mIe2TPVGWHRnLtzJTnSGp2NTcbNXsd0i3UN8H2cey0iBdd-9B7V94sYxwPqJYj7x-3TVTpL42IvjIhvtC8fqI_1Ny4fPeLRBC8Fp3noe4=w235-h314-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPGuU-GiHvy5UXSvAs7JGc8xcndtxWqbjAPyzM0YpobqHA2K3cI6M5DkVNZ2jL4fBYlKgPSYIYS5Rk_fU3pHvwDdeoM3VX4CFX0_KXuKcFLunH8y4A=w235-h314-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPy-MPrvjLGgJLFwYrtNs81PBOn1f-mJIGd6lVUmYMcNdrKY7jsca1gJB4tN_tW13xEdQ9rD19oOgiL15P5SKnlgGY1NOd_XWbBnmwt90XQlIgf8Zk=w235-h314-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOd3-eIaQEyzmHTFjhEvypZyEITPyyigJ6yaDkhJRwwhTmI68N6O7-jtBEW5_9ySanLA1ZAkmeR0uRiHxF_UDYstAxaSxLFSzygyJqPTVoiWfLIV14=w235-h314-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMkfT8CFj1CZdvCF7pYsgHdRsR0jIO2uMg6wEImvkLF6Nf3OFNIrdfrxOIuyHgST07sDpNaX4AxPs2E42o8dKq9BsqWBDflOCO81i49zZxDSk7XeZo=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczMVz6otJ_P3NLdwZdbEx-hMyueVziuhZ7u6XFf392weaDQ5Bv9qjDpIuJZybWxy3cz2v43NwDN8ZYNVz4Qw6XLhDxzLN-gnNoaQR04WbIpVOhRPdfQ=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczPchurgQE7mxgs28QGKlG1RRQCqD88f19jNCrFaEIlWtC15BcqA_QPYvepsBtBr9QpmfoY1UCfr8lcQlS4QnKhuyvtfvdc2-7AKaPsmrzEVB73iYVk=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczOL_dkOECQspcAUnjUtL_swwthfOz9SJgoamasuorGiN1UB6obcu1PH4oU6GihtFKH6O48I2owTm1GsQwZqt3BlOgFDHvyk6Ws11EBUNJaF-K06ejs=w236-h315-no",
-            "https://lh3.googleusercontent.com/pw/AP1GczNPJmn-2DgdfE9xWjtU4cyJOt780hroPfwk9dB_-WmS7gJ5YtrjKBMPDimUj7XTuP58OOe1KOtzCqvNMASWlbRiGYqAapxmKElNPxeg-agT2hJXDtg=w236-h315-no"
+            "/images/hotels/the-shambhu-lodge-rakchham/01.webp",
+            "/images/hotels/the-shambhu-lodge-rakchham/02.webp",
+            "/images/hotels/the-shambhu-lodge-rakchham/03.webp",
+            "/images/hotels/the-shambhu-lodge-rakchham/04.webp"
+        ],
+        galleryAlts: [
+            "The Shambhu Lodge, a stone-and-timber lodge in Rakchham under mountain cloud",
+            "The lodge's wooden sun deck facing the forested walls of the Sangla valley",
+            "Open-air deck and sitting area at The Shambhu Lodge",
+            "A pine-panelled double room at The Shambhu Lodge"
         ]
     },
     {
@@ -350,17 +395,30 @@ export const hotels: Hotel[] = [
         type: "PREMIUM",
         price: "On Request",
         rating: 4,
-        image: "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_114115-scaled.jpg",
+        image: "/images/hotels/hotel-palvey-kaza/01.webp",
+        imageAlt: "Hotel Palvey's balconied front on a Kaza street below the mountains",
         description: "Known for offering some of the best mountain views in the Spiti Valley. The hotel combines traditional Spitian hospitality with modern comforts, featuring clean, well-furnished rooms with wooden interiors and high-speed Wi-Fi.",
         features: ["Mountain View", "Family Friendly", "Central Location", "Restaurant", "Wooden Interiors", "High-Speed WiFi"],
         policies: ["Cash Payment Preferred", "Couples Friendly"],
         gallery: [
-            "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_114115-scaled.jpg",
-            "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_115024-scaled.jpg",
-            "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_114224-scaled.jpg",
-            "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_114634-scaled.jpg",
-            "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_114812-scaled.jpg",
-            "https://hotelpalveykaza.com/wp-content/uploads/2023/06/IMG_20230613_114402-scaled.jpg"
+            "/images/hotels/hotel-palvey-kaza/01.webp",
+            "/images/hotels/hotel-palvey-kaza/02.webp",
+            "/images/hotels/hotel-palvey-kaza/03.webp",
+            "/images/hotels/hotel-palvey-kaza/04.webp",
+            "/images/hotels/hotel-palvey-kaza/05.webp",
+            "/images/hotels/hotel-palvey-kaza/06.webp",
+            "/images/hotels/hotel-palvey-kaza/07.webp",
+            "/images/hotels/hotel-palvey-kaza/08.webp"
+        ],
+        galleryAlts: [
+            "Hotel Palvey's balconied front on a Kaza street below the mountains",
+            "Spiti mountains framed by a room window at Hotel Palvey",
+            "Window table looking out over Kaza",
+            "Room with a wide window onto the Spiti range",
+            "Super Deluxe room with a window seat",
+            "Reception with Tibetan thangkas and an endless-knot carving",
+            "Dining hall with long wooden tables",
+            "Pine-panelled double room"
         ]
     },
     {
@@ -370,19 +428,28 @@ export const hotels: Hotel[] = [
         type: "PREMIUM",
         price: "On Request",
         rating: 4.5,
-        image: "/images/delek house/1.jpeg",
+        image: "/images/hotels/the-delek-house-kaza/01.webp",
+        imageAlt: "The Delek House among Kaza's rooftops below the bare Spiti mountains",
         description: "A cozy 3-star property in the heart of Kaza, near the D.F.O. Forest Office. Hotel Delek House is renowned for its warm Himalayan hospitality, homely atmosphere, and the in-house restaurant 'Sizzle-In' serving local and multi-cuisine meals. An ideal base for exploring monasteries, markets, and scenic trails.",
         features: ["Mountain View", "Free WiFi", "Restaurant (Sizzle-In)", "Free Parking", "Room Service", "Laundry", "24/7 Front Desk", "Pet Friendly", "Tour Assistance"],
         policies: ["Check-in: 12 PM", "Check-out: 11 AM", "Couples Welcome", "Welcome Drink on Arrival"],
         gallery: [
-            "/images/delek house/1.jpeg",
-            "/images/delek house/2.jpeg",
-            "/images/delek house/3.jpeg",
-            "/images/delek house/4.jpeg",
-            "/images/delek house/5.jpeg",
-            "/images/delek house/6.jpeg",
-            "/images/delek house/7.jpeg",
-            "/images/delek house/8.jpeg"
+            "/images/hotels/the-delek-house-kaza/01.webp",
+            "/images/hotels/the-delek-house-kaza/02.webp",
+            "/images/hotels/the-delek-house-kaza/03.webp",
+            "/images/hotels/the-delek-house-kaza/04.webp",
+            "/images/hotels/the-delek-house-kaza/05.webp",
+            "/images/hotels/the-delek-house-kaza/06.webp",
+            "/images/hotels/the-delek-house-kaza/07.webp"
+        ],
+        galleryAlts: [
+            "The Delek House among Kaza's rooftops below the bare Spiti mountains",
+            "Front of The Delek House with carved Spitian windows",
+            "Dining room with a hand-painted Buddhist mural",
+            "Lounge with Tibetan-style ceiling and wooden cabinets",
+            "Deluxe double room at The Delek House",
+            "Twin room with wooden floors",
+            "Super Deluxe room with a writing chair"
         ]
     },
     {

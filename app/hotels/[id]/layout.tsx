@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
             title,
             description,
             url: `/hotels/${hotel.id}`,
-            images: [{ url: hotel.image, alt: `${name}, ${hotel.location}` }],
+            images: [{ url: hotel.image, alt: hotel.imageAlt || `${name}, ${hotel.location}` }],
             type: 'website',
         },
     };
