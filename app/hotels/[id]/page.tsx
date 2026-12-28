@@ -1,9 +1,10 @@
 'use client';
 
 import { use, useRef, useState } from 'react';
-import { hotels } from '@/lib/data';
+import { hotels, locationPages, totalRooms, formatTime } from '@/lib/data';
+import { hotelFaqs, nearbyHotels, hotelDisplayName } from '@/lib/hotel-faq';
 import BookingModal from '@/components/BookingModal';
-import { MapPin, Wifi, Coffee, Star, ArrowLeft, Check, Shield, Image as ImageIcon, Wind, Mountain, Utensils, Car, Clock, Phone, Mail } from 'lucide-react';
+import { MapPin, Wifi, BedDouble, ArrowLeft, Check, Shield, Image as ImageIcon, Wind, Mountain, Utensils, Car, Clock, Phone, Mail } from 'lucide-react';
 import Link from 'next/link';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -61,6 +62,11 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
     if (!hotel) return <div className="text-white text-center pt-40">Hotel not found</div>;
 
     const galleryImages = hotel.gallery || [hotel.image, hotel.image, hotel.image, hotel.image];
+    const rooms = totalRooms(hotel);
+    const faqs = hotelFaqs(hotel);
+    const nearby = nearbyHotels(hotel);
+    const locationPage = locationPages[hotel.location];
+    const displayName = hotelDisplayName(hotel);
 
     // Mock amenities icons mapping
     const getIcon = (feature: string) => {
@@ -119,11 +125,13 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
 
                                 <div className="flex items-center gap-3">
                                     <div className="p-2 border border-white/20 rounded-full">
-                                        <Star className="w-5 h-5 text-[var(--gold-accent)] fill-[var(--gold-accent)]" />
+                                        <BedDouble className="w-5 h-5 text-[var(--gold-accent)]" />
                                     </div>
                                     <div>
-                                        <span className="block text-white/40 text-xs uppercase tracking-widest mb-0.5">Rating</span>
-                                        <span className="text-white font-medium">{Number.isInteger(hotel.rating) ? `${hotel.rating}.0` : hotel.rating} / 5.0 STARS</span>
+                                        <span className="block text-white/40 text-xs uppercase tracking-widest mb-0.5">Rooms</span>
+                                        <span className="text-white font-medium">
+                                            {rooms ? `${rooms} rooms` : hotel.rooms?.length ? `${hotel.rooms.length} room types` : hotel.type}
+                                        </span>
                                     </div>
                                 </div>
 
@@ -154,10 +162,12 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                                     <p className="text-xl md:text-2xl text-white/80 font-light leading-relaxed mb-8 first-letter:text-7xl first-letter:font-serif first-letter:text-[var(--gold-accent)] first-letter:float-left first-letter:mr-4 first-letter:mt-[-10px]">
                                         {hotel.description}
                                     </p>
-                                    <p className="text-white/50 text-lg leading-relaxed">
-                                        Immerse yourself in the raw beauty of the Himalayas. {hotel.name} isn't just a place to stay; it's a gateway to the ancient culture and breathtaking landscapes of {hotel.location}.
-                                        Whether you're sipping locally sourced tea by the window or gazing at the starlit sky from your balcony, every moment here is curated to connect you with nature.
-                                    </p>
+                                    {hotel.setting && (
+                                        <p className="text-white/60 text-lg leading-relaxed">
+                                            {hotel.setting}{hotel.bestFor ? ` Best for: ${hotel.bestFor.charAt(0).toLowerCase()}${hotel.bestFor.slice(1)}.` : ''}
+                                        </p>
+                                    )}
+                                    <p className="text-white/40 text-sm">Updated December 2026 by the Himalayan Discovery team in Kalpa.</p>
                                 </div>
                             </section>
 
@@ -189,6 +199,34 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                                 </div>
                             </section>
 
+                            {/* Rooms */}
+                            {hotel.rooms && hotel.rooms.length > 0 && (
+                                <section className="reveal-text">
+                                    <h2 className="text-3xl font-serif text-white mb-8">Rooms at <span className="text-[var(--gold-accent)]">{displayName}</span></h2>
+                                    <div className="overflow-x-auto">
+                                        <table className="w-full text-left text-white/80 border-collapse">
+                                            <thead>
+                                                <tr className="border-b border-white/20 text-xs uppercase tracking-widest text-white/40">
+                                                    <th className="py-3 pr-4 font-medium">Room type</th>
+                                                    <th className="py-3 pr-4 font-medium">Rooms</th>
+                                                    <th className="py-3 font-medium">Note</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                {hotel.rooms.map((r) => (
+                                                    <tr key={r.name} className="border-b border-white/10">
+                                                        <td className="py-3 pr-4 text-white">{r.name}</td>
+                                                        <td className="py-3 pr-4">{r.count ?? 'Ask us'}</td>
+                                                        <td className="py-3 text-white/60">{r.note ?? ''}</td>
+                                                    </tr>
+                                                ))}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <p className="text-white/40 text-sm mt-4">Rates depend on dates and meal plan; ask us on WhatsApp for a quote. GST is extra as applicable.</p>
+                                </section>
+                            )}
+
                             {/* Amenities Grid */}
                             <section className="reveal-text">
                                 <h3 className="text-3xl font-serif text-white mb-12">Curated <span className="text-[var(--gold-accent)]">Amenities</span></h3>
@@ -198,8 +236,7 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                                             <div className="mb-4 inline-flex p-3 rounded-full bg-white/5 text-[var(--gold-accent)] group-hover:bg-[var(--gold-accent)] group-hover:text-black transition-all">
                                                 {getIcon(feature)}
                                             </div>
-                                            <h4 className="text-white font-medium mb-2">{feature}</h4>
-                                            <p className="text-sm text-white/40">Premium quality and 24/7 service included.</p>
+                                            <h4 className="text-white font-medium">{feature}</h4>
                                         </div>
                                     ))}
                                 </div>
@@ -215,12 +252,58 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                                             <span className="text-white/70">{policy}</span>
                                         </div>
                                     ))}
-                                    <div className="flex items-start gap-4">
-                                        <Clock className="w-5 h-5 text-white/30 mt-0.5 flex-shrink-0" />
-                                        <span className="text-white/70">Check-in: 12:00 PM / Check-out: 11:00 AM</span>
-                                    </div>
+                                    {hotel.checkIn && hotel.checkOut && (
+                                        <div className="flex items-start gap-4">
+                                            <Clock className="w-5 h-5 text-white/30 mt-0.5 flex-shrink-0" />
+                                            <span className="text-white/70">Check-in: {formatTime(hotel.checkIn)} / Check-out: {formatTime(hotel.checkOut)}</span>
+                                        </div>
+                                    )}
+                                    {hotel.rooms && hotel.rooms.length > 0 && (
+                                        <div className="flex items-start gap-4">
+                                            <Shield className="w-5 h-5 text-white/30 mt-0.5 flex-shrink-0" />
+                                            <span className="text-white/70">Children under 5 stay free without an extra bed</span>
+                                        </div>
+                                    )}
+                                    {hotel.season && (
+                                        <div className="flex items-start gap-4">
+                                            <Clock className="w-5 h-5 text-white/30 mt-0.5 flex-shrink-0" />
+                                            <span className="text-white/70">{hotel.season}</span>
+                                        </div>
+                                    )}
                                 </div>
                             </section>
+
+                            {/* FAQ: same list as the FAQPage schema in layout.tsx */}
+                            <section className="reveal-text">
+                                <h2 className="text-3xl font-serif text-white mb-8">Questions about <span className="text-[var(--gold-accent)]">{displayName}</span></h2>
+                                <div className="space-y-6">
+                                    {faqs.map((f) => (
+                                        <div key={f.question} className="border-l-2 border-[var(--gold-accent)] pl-6 py-1">
+                                            <h3 className="text-lg font-bold text-white mb-2">{f.question}</h3>
+                                            <p className="text-white/60">{f.answer}</p>
+                                        </div>
+                                    ))}
+                                </div>
+                            </section>
+
+                            {/* Nearby stays */}
+                            {(nearby.length > 0 || locationPage) && (
+                                <section className="reveal-text">
+                                    <h2 className="text-2xl font-serif text-white mb-6">More stays in {hotel.location}</h2>
+                                    <div className="flex flex-wrap gap-3">
+                                        {nearby.map((h) => (
+                                            <Link key={h.id} href={`/hotels/${h.id}`} className="px-5 py-2 border border-white/20 rounded-full text-white/80 hover:bg-white hover:text-black transition-all text-sm">
+                                                {hotelDisplayName(h)}
+                                            </Link>
+                                        ))}
+                                        {locationPage && (
+                                            <Link href={locationPage.href} className="px-5 py-2 bg-[var(--gold-accent)] rounded-full text-black font-bold hover:bg-white transition-all text-sm">
+                                                {locationPage.label}
+                                            </Link>
+                                        )}
+                                    </div>
+                                </section>
+                            )}
 
                         </div>
 
@@ -237,14 +320,14 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
 
                                         <div className="my-6 pb-6 border-b border-white/10">
                                             <div className="text-4xl font-serif text-white mb-2">{hotel.price}</div>
-                                            <div className="text-sm text-white/40">Includes all taxes & fees</div>
+                                            <div className="text-sm text-white/40">Quote on WhatsApp for your dates. GST extra.</div>
                                         </div>
 
                                         <div className="space-y-4 mb-8">
                                             <div className="grid grid-cols-2 gap-4">
                                                 <div className="bg-white/5 p-4 rounded-lg border border-white/5">
                                                     <span className="block text-xs text-white/40 mb-1">Check-in</span>
-                                                    <span className="block text-white font-medium">Anytime</span>
+                                                    <span className="block text-white font-medium">{hotel.checkIn ? `From ${formatTime(hotel.checkIn)}` : 'Ask us'}</span>
                                                 </div>
                                                 <div className="bg-white/5 p-4 rounded-lg border border-white/5">
                                                     <span className="block text-xs text-white/40 mb-1">Guests</span>
@@ -271,7 +354,7 @@ export default function HotelDetail({ params }: { params: Promise<{ id: string }
                                         </button>
 
                                         <p className="text-center text-xs text-white/30 mt-6">
-                                            Free cancellation up to 48 hours before check-in.
+                                            Call or WhatsApp +91 97362 85518
                                         </p>
                                     </div>
                                 </div>

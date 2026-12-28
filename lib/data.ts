@@ -32,7 +32,48 @@ export interface Hotel {
     gallery?: string[];
     /** One description per gallery photo, same order as gallery. */
     galleryAlts?: string[];
+    /** Room categories as listed on the Himalayan Discovery partner system (b2b.himalayadiscovery.com). */
+    rooms?: HotelRoom[];
+    /** 24-hour times, e.g. "14:00". */
+    checkIn?: string;
+    checkOut?: string;
+    /** One plain sentence on where the hotel sits, in our own words. */
+    setting?: string;
+    /** Who the hotel suits best, for comparison tables. */
+    bestFor?: string;
+    /** The view from the hotel, only where our photos show it. */
+    view?: string;
+    /** Season or opening note, e.g. closed in winter. */
+    season?: string;
 }
+
+export interface HotelRoom {
+    name: string;
+    count?: number;
+    note?: string;
+}
+
+/** Where to read more about stays in each hotel location. */
+export const locationPages: Record<string, { href: string; label: string }> = {
+    Kalpa: { href: '/best-hotels-in-kalpa', label: 'Hotels in Kalpa' },
+    Sarahan: { href: '/hotels-in-sarahan-near-bhimakali-temple', label: 'Hotels in Sarahan' },
+    Rakchham: { href: '/homestays-in-rakchham-kinnaur', label: 'Stays in Rakchham' },
+    Kaza: { href: '/spiti-valley-hotels-homestays', label: 'Hotels in Kaza and Spiti' },
+};
+
+/** Total rooms, only when every category has a count. */
+export const totalRooms = (hotel: Hotel): number | null => {
+    if (!hotel.rooms?.length || hotel.rooms.some((r) => r.count === undefined)) return null;
+    return hotel.rooms.reduce((sum, r) => sum + (r.count || 0), 0);
+};
+
+/** "14:00" -> "2:00 PM" */
+export const formatTime = (t: string) => {
+    const [h, m] = t.split(':').map(Number);
+    const suffix = h >= 12 ? 'PM' : 'AM';
+    const hour = h % 12 === 0 ? 12 : h % 12;
+    return `${hour}:${String(m).padStart(2, '0')} ${suffix}`;
+};
 
 // Helper to generate multiple images
 // Helper to generate multiple images
@@ -221,7 +262,7 @@ export const hotels: Hotel[] = [
         imageAlt: "Hotel Sarahan Inn, a four-storey hotel on the hillside road into Sarahan",
         description: "Breathtaking mountain views, in-house restaurant, and cozy rooms. Wake up to the majestic Shrikhand Mahadev peak directly from your window.",
         features: ["Mountain View", "Family Friendly", "Free WiFi", "Restaurant", "Hot Water", "Parking"],
-        policies: ["Check-in: 12 PM", "Check-out: 11 AM", "No Pets"],
+        policies: ["No Pets"],
         gallery: [
             "/images/hotels/hotel-sarahan-inn/01.webp",
             "/images/hotels/hotel-sarahan-inn/02.webp",
@@ -241,7 +282,18 @@ export const hotels: Hotel[] = [
             "Wood-panelled dining hall with guests at dinner",
             "Deluxe room with a sitting corner and TV",
             "Pine-panelled reception and lobby"
-        ]
+        ],
+        rooms: [
+            { name: "Super Deluxe Room", count: 9 },
+            { name: "Deluxe Room", count: 10 },
+            { name: "Semi-Deluxe Room", count: 8 },
+            { name: "Dormitory", note: "Beds sold per person, no balcony" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "On the hillside road into Sarahan, the temple village about 85 km before Kalpa on the Shimla to Kinnaur route.",
+        bestFor: "Families and groups breaking the drive from Shimla to Kalpa",
+        view: "Valley and Shrikhand range from the rooftop terrace"
     },
 
     {
@@ -273,7 +325,19 @@ export const hotels: Hotel[] = [
             "Double room with a Kinnauri rug",
             "Room with a carved wooden headboard",
             "Twin room at Hotel White Nest"
-        ]
+        ],
+        rooms: [
+            { name: "Super Deluxe Room", count: 3 },
+            { name: "Deluxe Room", count: 6 },
+            { name: "Classic Room", count: 4, note: "No balcony" },
+            { name: "Family Suite", count: 1 },
+            { name: "4-Bed Deluxe Room", note: "Sleeps 4" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "On Rogi Road in Kalpa village; the Himalayan Discovery office is in the hotel's basement.",
+        bestFor: "Couples and families who want the Kinner Kailash view and the widest choice of rooms",
+        view: "Kinner Kailash range"
     },
     {
         id: "him-paradise",
@@ -304,7 +368,16 @@ export const hotels: Hotel[] = [
             "Room with warm wood and turquoise walls",
             "Room with a built-in desk and TV",
             "Wide view of a Classic room"
-        ]
+        ],
+        rooms: [
+            { name: "Deluxe Room", count: 4 },
+            { name: "Classic Room", count: 5 },
+            { name: "Group stay", note: "Shared kitchen access" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "In Kalpa village, a short walk from the other two Kalpa hotels we work with.",
+        bestFor: "Budget trips, families and groups who want a shared kitchen"
     },
     {
         id: "royal-voyages",
@@ -317,7 +390,7 @@ export const hotels: Hotel[] = [
         imageAlt: "The Kinner Kailash range rising above the clouds from a Hotel Royal Voyages balcony",
         description: "Comfortable balcony rooms with hot water and a dedicated travel desk. Arranging your local sightseeing tours right from the reception.",
         features: ["Budget Friendly", "Balcony Rooms", "Hot Water", "Travel Desk", "Car Rental"],
-        policies: ["Check-in: 12 PM", "Check-out: 12 PM"],
+        policies: [],
         gallery: [
             "/images/hotels/hotel-royal-voyages-kalpa/01.webp",
             "/images/hotels/hotel-royal-voyages-kalpa/02.webp",
@@ -335,7 +408,17 @@ export const hotels: Hotel[] = [
             "Room with a wall of windows onto the mountains",
             "Deluxe double room at Hotel Royal Voyages",
             "Room with twin windows and a writing desk"
-        ]
+        ],
+        rooms: [
+            { name: "Deluxe Room", count: 6 },
+            { name: "Classic Room", count: 7 },
+            { name: "Group stay", note: "Shared kitchen access" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "In Kalpa, with balconies that face the Kinner Kailash range.",
+        bestFor: "Budget travellers who still want a balcony view of the peaks",
+        view: "Kinner Kailash range from the balconies"
     },
     {
         id: "rupin-river-view",
@@ -362,7 +445,19 @@ export const hotels: Hotel[] = [
             "The hotel's front under fresh snow",
             "The Sangla valley and the Baspa river below Rakchham",
             "Restaurant with tall windows onto the forest"
-        ]
+        ],
+        rooms: [
+            { name: "Executive Room", count: 4 },
+            { name: "Deluxe Room", count: 7 },
+            { name: "Classic Room", count: 3 },
+            { name: "Family Suite", count: 1 },
+            { name: "4-Bed Deluxe Room", count: 1, note: "Sleeps 4" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "In Rakchham, on the Baspa river between Sangla and Chitkul in the Sangla valley.",
+        bestFor: "Families and small groups visiting Chitkul and the Sangla valley",
+        view: "Sangla valley, Baspa river and snow peaks"
     }, {
         id: "shambhu-lodge",
         name: "SHAMBHU LODGE",
@@ -386,7 +481,17 @@ export const hotels: Hotel[] = [
             "The lodge's wooden sun deck facing the forested walls of the Sangla valley",
             "Open-air deck and sitting area at The Shambhu Lodge",
             "A pine-panelled double room at The Shambhu Lodge"
-        ]
+        ],
+        rooms: [
+            { name: "Super Deluxe Room" },
+            { name: "Classic Room" },
+            { name: "Group stay", note: "Shared kitchen access" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "A stone-and-timber lodge in Rakchham village in the Sangla valley.",
+        bestFor: "Couples and small groups who want a quiet village lodge",
+        view: "Forested walls of the Sangla valley from the sun deck"
     },
     {
         id: "palvey",
@@ -419,7 +524,17 @@ export const hotels: Hotel[] = [
             "Reception with Tibetan thangkas and an endless-knot carving",
             "Dining hall with long wooden tables",
             "Pine-panelled double room"
-        ]
+        ],
+        rooms: [
+            { name: "Deluxe Room", count: 6 },
+            { name: "Super Deluxe Room", count: 6 }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "On a street in Kaza town, the main base for Spiti valley trips.",
+        bestFor: "Summer Spiti trips based in Kaza",
+        view: "Spiti mountains from the room windows",
+        season: "Closed in winter. Message us for this season's opening dates."
     },
     {
         id: "delek-house",
@@ -432,7 +547,7 @@ export const hotels: Hotel[] = [
         imageAlt: "The Delek House among Kaza's rooftops below the bare Spiti mountains",
         description: "A cozy 3-star property in the heart of Kaza, near the D.F.O. Forest Office. Hotel Delek House is renowned for its warm Himalayan hospitality, homely atmosphere, and the in-house restaurant 'Sizzle-In' serving local and multi-cuisine meals. An ideal base for exploring monasteries, markets, and scenic trails.",
         features: ["Mountain View", "Free WiFi", "Restaurant (Sizzle-In)", "Free Parking", "Room Service", "Laundry", "24/7 Front Desk", "Pet Friendly", "Tour Assistance"],
-        policies: ["Check-in: 12 PM", "Check-out: 11 AM", "Couples Welcome", "Welcome Drink on Arrival"],
+        policies: ["Couples Welcome", "Welcome Drink on Arrival"],
         gallery: [
             "/images/hotels/the-delek-house-kaza/01.webp",
             "/images/hotels/the-delek-house-kaza/02.webp",
@@ -450,7 +565,17 @@ export const hotels: Hotel[] = [
             "Deluxe double room at The Delek House",
             "Twin room with wooden floors",
             "Super Deluxe room with a writing chair"
-        ]
+        ],
+        rooms: [
+            { name: "Deluxe Room", count: 6 },
+            { name: "Super Deluxe Room", count: 6 },
+            { name: "Group stay", note: "Shared kitchen access" }
+        ],
+        checkIn: "14:00",
+        checkOut: "11:00",
+        setting: "In the heart of Kaza near the D.F.O. Forest Office, among the town's rooftops.",
+        bestFor: "Couples and groups based in Kaza for monastery and village day trips",
+        view: "The bare Spiti mountains around Kaza"
     },
     {
         id: "golden-peak",
