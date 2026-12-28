@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { Heart } from 'lucide-react';
@@ -17,7 +18,7 @@ export default function HoneymoonPage() {
         <main className="min-h-screen bg-[var(--background)]">
             <section className="relative h-[70vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/honeymoon-hero.png" alt="Romantic Honeymoon" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/honeymoon-hero.webp" alt="Romantic Honeymoon" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">
@@ -82,6 +83,16 @@ export default function HoneymoonPage() {
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "Is Spiti too harsh for a honeymoon?",
+        "answer": "It's an adventure honeymoon. If you both love nature, road trips, and mountains, it's romantic. If you prefer pool-side luxury and spas, Manali might be better. Spiti is about raw beauty."
+    },
+    {
+        "question": "Which month is best for a honeymoon?",
+        "answer": "June and September are perfect. The weather is pleasant, roads are open, and it's not too crowded, giving you plenty of privacy."
+    }
+]} />
         </main>
     );
 }

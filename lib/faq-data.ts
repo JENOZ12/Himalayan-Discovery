@@ -5,11 +5,11 @@ export interface FAQItem {
 }
 
 export const faqData: FAQItem[] = [
-    // --- TRENDING 2026 (SISSU BAN & UPDATES) ---
-    { category: "Sissu Ban", question: "Is Sissu completely closed to tourists from Jan 20 to Feb 28, 2026?", answer: "Yes, tourism is suspended for 40 days due to local deity rituals. Hotels and homestays are closed." },
+    // --- SISSU WINTER CLOSURE ---
+    { category: "Sissu Ban", question: "Does Sissu close to tourists in winter?", answer: "In recent winters the Sissu panchayat has paused tourism for about 40 days from around late January for local deity rituals, and hotels close during that time. Check the 2027 dates before you book." },
     { category: "Sissu Ban", question: "Can I still drive through Sissu via Atal Tunnel to reach Keylong?", answer: "Yes, the highway (NH-3) remains open for transit to Keylong/Jispa. You cannot stop for sightseeing in Sissu." },
     { category: "Sissu Ban", question: "Which adventure activities are banned in Sissu?", answer: "All activities including Zipline, ATV rides, and boating in Sissu Lake are suspended." },
-    { category: "Sissu Ban", question: "Are hotels in Sissu taking bookings for Feb 2026?", answer: "No. Bookings are paused. Look for stays in Keylong or Manali instead." },
+    { category: "Sissu Ban", question: "Are hotels in Sissu open in February?", answer: "Usually not while the ritual period is on. Look for stays in Keylong or Manali instead." },
     { category: "Sissu Ban", question: "Why did Sissu Gram Panchayat suspend tourism?", answer: "To honor the 'Dev Khel' (Deity Dance) and silence required for local rituals." },
     { category: "Sissu Ban", question: "Can I visit Sissu Lake or Waterfall during ritual?", answer: "No, access to these spots is restricted to locals only." },
     { category: "Sissu Ban", question: "Are day trips from Manali to Sissu allowed?", answer: "You can drive through, but stopping for leisure/picnics is discouraged." },
@@ -18,7 +18,7 @@ export const faqData: FAQItem[] = [
 
     // --- UNESCO & ECO-CONSCIOUS TRAVEL ---
     { category: "Eco-Travel", question: "What are Spiti Biosphere Reserve rules?", answer: "Strict 'Leave No Trace' policy. No camping near water bodies. No loud music." },
-    { category: "Eco-Travel", question: "Green Fee for entering Spiti 2026?", answer: "Proposal for ₹200-500 environmental cess per vehicle at Sumdo/Losar checkpost." },
+    { category: "Eco-Travel", question: "Is there a green fee for entering Spiti?", answer: "An environmental fee per vehicle at the Spiti checkposts has been proposed. Check the current rule with us before you travel." },
     { category: "Eco-Travel", question: "Where are Water Refill Stations in Kaza?", answer: "Available at Spiti Ecosphere office, Taste of Spiti, and Sol Cafe." },
     { category: "Eco-Travel", question: "Zero-Waste homestays in Pin Valley?", answer: "Look for homestays in Mud Village that use solar cookers and traditional insulation." },
     { category: "Eco-Travel", question: "Is single-use plastic banned?", answer: "Yes, strictly enforced. Plastic bottles/bags are confiscated at checkposts." },
@@ -28,19 +28,19 @@ export const faqData: FAQItem[] = [
     { category: "Eco-Travel", question: "What is High-Altitude Conscious Travel?", answer: "Using dry toilets, saving water, and respecting local silence." },
 
     // --- WINTER SPITI (SNOW LEOPARD) ---
-    { category: "Winter", question: "Cost of Snow Leopard expedition 2026?", answer: "₹80,000 to ₹1,20,000 per person for a 7-day guided tour." },
+    { category: "Winter", question: "What does a snow leopard expedition cost?", answer: "₹80,000 to ₹1,20,000 per person for a 7-day guided tour." },
     { category: "Winter", question: "Is Chicham Bridge accessible in Jan?", answer: "Yes, unless there is fresh heavy snowfall blocking the Kaza-Kibber road." },
     { category: "Winter", question: "Chances of spotting Snow Leopard in Feb?", answer: "High (60-70%). It is mating season, so they move frequently." },
     { category: "Winter", question: "Winter-Ready 4x4 rentals in Shimla?", answer: "We provide modified 4x4 Scorpios/Thars with snow chains." },
     { category: "Winter", question: "How to book Heated Homestay?", answer: "Contact us. We partner with homestays using traditional 'Bukhari' heating." },
     { category: "Winter", question: "Is Spiti River trek open?", answer: "Yes, walking on frozen river is possible with guides in Jan/Feb." },
     { category: "Winter", question: "Current temp in Kaza?", answer: "Expect -15°C day to -30°C night." },
-    { category: "Winter", question: "Cham Dance dates Feb 2026?", answer: "Check Kibber and Komic monastery schedules. Usually around Losar." },
+    { category: "Winter", question: "When are the winter Cham dances?", answer: "Check Kibber and Komic monastery schedules. Usually around Losar." },
     { category: "Winter", question: "Shimla-Kinnaur road status?", answer: "Open. This is the only all-weather access to Spiti." },
     { category: "Winter", question: "Mandatory thermal gear?", answer: "Merino wool baselayers, -30°C rated down jacket, and insulated boots." },
 
     // --- PERMITS & DIGITAL NOMAD ---
-    { category: "Digital Nomad", question: "Do Indians need permits 2026?", answer: "No. Just valid ID." },
+    { category: "Digital Nomad", question: "Do Indians need permits for Spiti?", answer: "No. Just valid ID." },
     { category: "Digital Nomad", question: "Foreigner e-ILP process?", answer: "Apply on Himachal e-district portal. Physical verification at Peo is smoother." },
     { category: "Digital Nomad", question: "Peo SDM office open Saturdays?", answer: "Usually closed or half-day. Plan for weekdays." },
     { category: "Digital Nomad", question: "Kaza 5G / Starlink?", answer: "Jio 5G is live in Kaza market! Starlink is not legal yet." },
@@ -52,7 +52,7 @@ export const faqData: FAQItem[] = [
 
     // --- FOOD & CULTURE ---
     { category: "Food Culture", question: "Seabuckthorn harvest time?", answer: "September. You can join locals in harvesting 'Drilbu' berries." },
-    { category: "Food Culture", question: "Halda Festival 2026?", answer: "Lahaul valley festival, usually mid-January." },
+    { category: "Food Culture", question: "When is the Halda festival?", answer: "A Lahaul valley festival, usually in mid-January." },
     { category: "Food Culture", question: "Losar with locals?", answer: "Stay in a homestay during Feb to witness festivities." },
     { category: "Food Culture", question: "Best Mokthuk in Kaza?", answer: "Taste of Spiti serves authentic mutton mokthuk." },
     { category: "Food Culture", question: "Buy Yak Cheese?", answer: "Available at Komic monastery and Langza homestays." },
@@ -61,15 +61,15 @@ export const faqData: FAQItem[] = [
     { category: "Food Culture", question: "Weaving workshop?", answer: "Women in Kibber weaving cooperative offer demos." },
     { category: "Food Culture", question: "Farm-to-table in Tabo?", answer: "Tabo has vast apple and apricot orchards offering fresh meals." },
 
-    // --- LOGISTICS 2026 ---
-    { category: "Logistics", question: "Kunzum Pass opening 2026?", answer: "Expected early June due to low snow this year." },
+    // --- LOGISTICS ---
+    { category: "Logistics", question: "When does Kunzum Pass open in 2027?", answer: "Usually between mid-May and early June. It has been closed for winter since early December 2026." },
     { category: "Logistics", question: "Petrol price Kaza?", answer: "Approx ₹102/L (higher than plains due to transport)." },
     { category: "Logistics", question: "Shared taxi Peo to Kaza?", answer: "Sumo service runs daily 7 AM from Peo bus stand." },
     { category: "Logistics", question: "Buffer days needed?", answer: "Keep 2 extra days for landslides/snow blocks." },
     { category: "Logistics", question: "Bike rentals in winter?", answer: "Closed. Roads are icy. Only locals ride." },
-    { category: "Logistics", question: "Chandratal status early 2026?", answer: "Closed till June. Road blocked by snow at Batal." },
+    { category: "Logistics", question: "When does Chandratal open?", answer: "Usually in June, once the road from Batal is clear of snow." },
     { category: "Logistics", question: "Malling Nala status?", answer: "New tunnel/bridge work in progress. Expect 30 min delays." },
-    { category: "Logistics", question: "Luxury Glamping 2026?", answer: "The Grand Dewachen and Spiti Village Resort are operational." },
+    { category: "Logistics", question: "Are there luxury stays in Spiti?", answer: "A few, such as The Grand Dewachen and Spiti Village Resort. Ask us which are open for your dates." },
     { category: "Logistics", question: "Leh to Spiti direct?", answer: "Nimu-Padum-Darcha road connects Zanskar to Lahaul, not Spiti directly." },
 
     // --- HEALTH & EMERGENCY ---

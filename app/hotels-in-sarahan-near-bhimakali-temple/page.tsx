@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { ArrowUpRight, Check, MapPin, Landmark } from 'lucide-react';
@@ -17,7 +18,7 @@ export default function SarahanPage() {
         <main className="min-h-screen bg-[var(--background)] selection:text-black selection:bg-[var(--gold-accent)]">
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/sarahan-hero.png" alt="Sarahan Bhimakali Temple" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/sarahan-hero.webp" alt="Sarahan Bhimakali Temple" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">
@@ -123,6 +124,20 @@ export default function SarahanPage() {
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "How far is Sarahan from Shimla?",
+        "answer": "Sarahan is approximately 165 km from Shimla. It takes about 6-7 hours by car due to winding mountain roads. It's a popular first stop on the Spiti Circuit."
+    },
+    {
+        "question": "Can we see snow in Sarahan?",
+        "answer": "Yes, Sarahan receives snowfall from late December to February. Hotels like Sarahan Inn remain open and offer heating, making it a beautiful winter destination."
+    },
+    {
+        "question": "Is the Shrikhand Mahadev view visible from the hotels?",
+        "answer": "Absolutely. The main highlight of staying at Sarahan Inn is the direct, unobstructed view of the majestic Shrikhand Mahadev peak right from your window."
+    }
+]} />
         </main>
     );
 }

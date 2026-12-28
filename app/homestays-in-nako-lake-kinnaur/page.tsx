@@ -18,7 +18,7 @@ export default function NakoPage() {
         <main className="min-h-screen bg-[var(--background)] selection:text-black selection:bg-[var(--gold-accent)]">
             <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0">
-                    <img src="/images/spiti-hotel-hero.png" alt="Nako Lake Village" className="w-full h-full object-cover brightness-[0.4]" />
+                    <img src="/images/spiti-hotel-hero.webp" alt="Nako Lake Village" className="w-full h-full object-cover brightness-[0.4]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)] via-transparent to-transparent" />
                 </div>
                 <div className="relative z-10 text-center px-6">

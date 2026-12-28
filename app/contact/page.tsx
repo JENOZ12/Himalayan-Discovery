@@ -45,7 +45,7 @@ export default function ContactPage() {
             {/* Immersive Background */}
             <div className="absolute inset-0 z-0">
                 <img
-                    src="/visual-journey/chandratal.png"
+                    src="/visual-journey/chandratal.webp"
                     alt="Starry Night Spiti"
                     className="w-full h-full object-cover brightness-[0.4] scale-105"
                 />

@@ -78,13 +78,13 @@ export const formatTime = (t: string) => {
 // Helper to generate multiple images
 // Helper to generate multiple images
 const genericHotels = [
-    "/images/generic-room.png",
-    "/images/generic-view.png",
-    "/images/generic-exterior.png",
-    "/images/luxury-amenities.png",
-    "/images/spiti-hotel-hero.png",
-    "/images/kalpa-hero.png",
-    "/images/sarahan-hero.png"
+    "/images/generic-room.webp",
+    "/images/generic-view.webp",
+    "/images/generic-exterior.webp",
+    "/images/luxury-amenities.webp",
+    "/images/spiti-hotel-hero.webp",
+    "/images/kalpa-hero.webp",
+    "/images/sarahan-hero.webp"
 ];
 
 // Helper to check and get random images - simplistic rotation
@@ -104,7 +104,7 @@ export const tours: Tour[] = [
         days: "8 Days",
         route: "Shimla → Kinnaur → Spiti",
         difficulty: "Moderate",
-        image: "/images/spiti-suv.png",
+        image: "/images/spiti-suv.webp",
         category: "Adventure",
         highlights: ["High-altitude Villages", "Chandratal Lake", "Key Monastery", "Comfy 4x4"],
         description: "A comfortable 4x4 expedition through the middle land. From high-altitude villages to the majestic Chandratal Lake.",
@@ -129,7 +129,7 @@ export const tours: Tour[] = [
         days: "10 Days",
         route: "Shimla → Kinnaur → Spiti → Manali",
         difficulty: "Moderate",
-        image: "/visual-journey/dhankar.png",
+        image: "/visual-journey/dhankar.webp",
         category: "Adventure",
         highlights: ["Sangla Valley", "Chitkul", "Nako Lake", "Kalpa Views"],
         description: "The ultimate road trip combining the lush valleys of Kinnaur with the raw, rugged beauty of Spiti.",
@@ -156,7 +156,7 @@ export const tours: Tour[] = [
         days: "9 Days",
         route: "Shimla → Spiti → Manali",
         difficulty: "Easy-Moderate",
-        image: "/visual-journey/nako.png",
+        image: "/visual-journey/nako.webp",
         category: "Road Trip",
         highlights: ["Tabo Monastery", "Dhankar Lake", "Gradual Ascent", "Scenic Highways"],
         description: "Perfect for first-timers. A gradual ascent from Shimla to Spiti allowing for better acclimatization and sightseeing.",
@@ -182,7 +182,7 @@ export const tours: Tour[] = [
         days: "8 Days",
         route: "Rohru → Pabbar Valley → Spiti",
         difficulty: "Challenging",
-        image: "/images/chanshal-pass.png",
+        image: "/images/chanshal-pass.webp",
         category: "Offbeat",
         highlights: ["Chanshal Pass", "Pabbar Valley", "Unseen Routes", "No Crowds"],
         description: "For the true adventurer. Cross the mighty Chanshal Pass and enter Spiti via the less-traveled Pabbar Valley.",
@@ -207,7 +207,7 @@ export const tours: Tour[] = [
         days: "7 Days",
         route: "Rohru → Kinnaur",
         difficulty: "Moderate",
-        image: "/images/kinnaur-valley.png",
+        image: "/images/kinnaur-valley.webp",
         category: "Cultural",
         highlights: ["Baspa Valley", "Tribal Culture", "Remote Villages", "Apple Orchards"],
         description: "Deep dive into the tribal heart of Himachal. Experience the unique culture and festivals of the Kinnauri people.",
@@ -231,7 +231,7 @@ export const tours: Tour[] = [
         days: "12 Days",
         route: "Rohru → Kinnaur → Spiti",
         difficulty: "Challenging",
-        image: "/images/camping-night.png",
+        image: "/images/camping-night.webp",
         category: "Expedition",
         highlights: ["Complete Circuit", "Remote Valleys", "Immersive Journey", "Diverse Lscapes"],
         description: "The magnum opus of Himalayan road trips. A complete circuit covering every shade of the mountains.",

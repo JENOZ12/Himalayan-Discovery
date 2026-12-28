@@ -87,7 +87,7 @@ export default function ToursPage() {
             <section className="hero-section relative h-[60vh] overflow-hidden flex items-end pb-12 md:pb-24">
                 <div className="hero-bg absolute inset-0 z-0">
                     <img
-                        src="/images/spiti-suv.png"
+                        src="/images/spiti-suv.webp"
                         className="w-full h-[140%] object-cover opacity-50 brightness-[0.6]"
                         alt="Expedition Journal"
                     />

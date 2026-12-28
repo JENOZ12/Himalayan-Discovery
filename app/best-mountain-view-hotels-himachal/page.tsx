@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { Mountain } from 'lucide-react';
@@ -80,6 +81,16 @@ export default function MountainViewPage() {
                     </div>
                 </div>
             </section>
+        <FaqSchema faqs={[
+    {
+        "question": "Do all rooms have views?",
+        "answer": "While our selected hotels are in prime view locations, usually 'Deluxe' or 'Premium' category rooms face the mountains directly. Standard rooms might have side views. We recommend booking the View Rooms specifically."
+    },
+    {
+        "question": "Which is better for views: Kalpa or Sarahan?",
+        "answer": "Both are unique. Sarahan offers a closer, greener view of the Shrikhand range. Kalpa offers a more dramatic, vertical 6000m+ face of the Kinner Kailash. Both are must-visits."
+    }
+]} />
         </main>
     );
 }
