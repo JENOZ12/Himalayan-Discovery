@@ -34,6 +34,7 @@ const INITIAL_SLIDES = [
   },
   {
     id: "chandratal-camp",
+    href: "/destinations/chandratal-lake-camping-guide",
     title: "CHANDRATAL",
     subtitle: "Moon Lake",
     desc: "Camping by the pristine crescent-shaped lake situated at 4,300 meters. A night sky you will never forget.",
@@ -238,7 +239,7 @@ export default function Home() {
             </p>
             <div className="hero-desc">
               <Link
-                href={`/tours/${activeSlide.id}`}
+                href={activeSlide.href ?? `/tours/${activeSlide.id}`}
                 style={{ backgroundColor: activeSlide.color }}
                 className="inline-flex items-center gap-3 px-8 py-4 text-black font-bold rounded-full transition-all duration-300 hover:scale-105 shadow-[0_0_20px_rgba(255,255,255,0.2)]"
               >
@@ -250,7 +251,7 @@ export default function Home() {
           <div className="hidden lg:flex gap-6 overflow-x-auto pb-10 scrollbar-hide snap-x pt-20 pl-10 items-center">
             {nextSlides.map((slide) => (
               <Link
-                href={`/tours/${slide.id}`}
+                href={slide.href ?? `/tours/${slide.id}`}
                 key={slide.id}
                 onMouseEnter={() => handleCardHover(slide)}
                 className="
@@ -280,7 +281,7 @@ export default function Home() {
             <div className="flex gap-4 overflow-x-auto w-full pb-4">
               {nextSlides.map((slide) => (
                 <Link
-                  href={`/tours/${slide.id}`}
+                  href={slide.href ?? `/tours/${slide.id}`}
                   key={slide.id}
                   className="w-16 h-16 rounded-lg overflow-hidden border border-white/20 flex-shrink-0 relative"
                 >
