@@ -5,6 +5,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
     title: 'Spiti Valley Travel Guide 2027 | 150+ Questions Answered',
     description: 'Spiti Valley travel guide updated for 2027: road status, Kunzum Pass opening, Sissu winter closure, new permit rules, winter expedition costs, and digital nomad facilities.',
+    alternates: { canonical: '/spiti-travel-guide-2026' },
 };
 
 export default function SpitiGuidePage() {
