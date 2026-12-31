@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     description: 'Surviving the Spiti winter requires the right stay. Discover hotels and homestays that remain open in winter with heating facilities.',
     keywords: ['Winter Spiti Hotels', 'Kaza Hotels in January', 'Heated Rooms Spiti', 'Winter Homestays'],
     alternates: { canonical: '/winter-spiti-valley-hotels' },
+    ...pagePreview('Winter Stays in Spiti Valley | Heated Rooms & Warm Hospitality', 'Surviving the Spiti winter requires the right stay. Discover hotels and homestays that remain open in winter with heating facilities.', '/winter-spiti-valley-hotels', '/images/winter-spiti-hero.webp'),
 };
 
 export default function WinterPage() {

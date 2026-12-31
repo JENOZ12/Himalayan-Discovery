@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { hotelDisplayName } from '@/lib/hotel-faq';
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Hotel White Nest and Hotel Royal Voyages in Kalpa face the Kinner Kailash range. Compare rooms and views, see when the peaks are clearest, and book a view room on WhatsApp.',
     keywords: ['Kinner Kailash View Hotels', 'Kalpa Sunrise View', 'Best view hotels Kinnaur'],
     alternates: { canonical: '/hotels-with-kinner-kailash-view' },
+    ...pagePreview('Hotels with a Kinner Kailash View in Kalpa | Himalayan Discovery', 'Hotel White Nest and Hotel Royal Voyages in Kalpa face the Kinner Kailash range. Compare rooms and views, see when the peaks are clearest, and book a view room on WhatsApp.', '/hotels-with-kinner-kailash-view', '/images/kalpa-hero.webp'),
 };
 
 export default function PeakViewPage() {

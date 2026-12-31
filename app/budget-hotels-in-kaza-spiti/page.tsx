@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Find clean, comfortable and affordable hotels in Kaza. Perfect for backpackers and road trippers looking for value in Spiti Valley.',
     keywords: ['Budget Hotels Kaza', 'Cheap stays Spiti', 'Hotels in Kaza', 'Delek House Kaza', 'Hotel Palvey Kaza'],
     alternates: { canonical: '/budget-hotels-in-kaza-spiti' },
+    ...pagePreview('Budget Hotels in Kaza | Affordable Stays in Spiti', 'Find clean, comfortable and affordable hotels in Kaza. Perfect for backpackers and road trippers looking for value in Spiti Valley.', '/budget-hotels-in-kaza-spiti', '/images/spiti-hotel-hero.webp'),
 };
 
 export default function KazaBudgetPage() {

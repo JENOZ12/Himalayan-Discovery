@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     description: 'Wake up to snow-capped peaks. Explore our selection of hotels with the best mountain views in Kinnaur and Spiti Valley.',
     keywords: ['Mountain View Hotels', 'Hotels with view of Kinner Kailash', 'Scenic Hotels Himachal', 'Sarahan Inn View'],
     alternates: { canonical: '/best-mountain-view-hotels-himachal' },
+    ...pagePreview('Best Mountain View Hotels in Himachal | Kinnaur & Spiti', 'Wake up to snow-capped peaks. Explore our selection of hotels with the best mountain views in Kinnaur and Spiti Valley.', '/best-mountain-view-hotels-himachal', '/images/kalpa-hero.webp'),
 };
 
 export default function MountainViewPage() {

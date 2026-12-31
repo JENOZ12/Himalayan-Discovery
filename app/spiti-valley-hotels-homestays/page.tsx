@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import StayTable from '@/components/StayTable';
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     alternates: {
         canonical: '/spiti-valley-hotels-homestays',
     },
+    ...pagePreview('Spiti Valley Hotels & Homestays | Best Stays in Kaza, Tabo, Nako', 'Find the best hotels and authentic homestays in Spiti Valley. From luxury tents in lovely Kaza to cozy mud houses in Nako and Tabo. Experience the warmth of Spitian hospitality.', '/spiti-valley-hotels-homestays', '/images/spiti-night-sky.webp'),
 };
 
 export default function SpitiHotelsPage() {

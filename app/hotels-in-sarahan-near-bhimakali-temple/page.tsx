@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Find the best hotels in Sarahan, Himachal Pradesh. Stay near the famous Bhimakali Temple with majestic views of Shrikhand Mahadev peak.',
     keywords: ['Hotels in Sarahan', 'Sarahan Inn', 'Bhimakali Temple Stay', 'Hotels near Jeori', 'View of Shrikhand Mahadev'],
     alternates: { canonical: '/hotels-in-sarahan-near-bhimakali-temple' },
+    ...pagePreview('Hotels in Sarahan near Bhimakali Temple: Sarahan Inn and Route Tips', 'Find the best hotels in Sarahan, Himachal Pradesh. Stay near the famous Bhimakali Temple with majestic views of Shrikhand Mahadev peak.', '/hotels-in-sarahan-near-bhimakali-temple', '/images/sarahan-hero.webp'),
 };
 
 export default function SarahanPage() {

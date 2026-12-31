@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import AreaStayPage from '@/components/AreaStayPage';
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Where to stay in the Sangla valley: our two stays are in Rakchham, between Sangla and Chitkul on the Baspa river. Rooms, distances from Kalpa and Shimla, and booking on WhatsApp.',
     keywords: ['Hotels in Sangla', 'Sangla valley hotels', 'Where to stay in Sangla', 'Rakchham hotels', 'Sangla Kinnaur stay'],
     alternates: { canonical: '/hotels-in-sangla' },
+    ...pagePreview('Hotels in Sangla Valley, Kinnaur: Where to Stay in 2027', 'Where to stay in the Sangla valley: our two stays are in Rakchham, between Sangla and Chitkul on the Baspa river. Rooms, distances from Kalpa and Shimla, and booking on WhatsApp.', '/hotels-in-sangla', '/images/rakchham-hero.webp'),
 };
 
 const faqs = [

@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     description: 'Discover the finest luxury hotels in Kinnaur. Experience premium comfort, wooden interiors, and stunning mountain views in Kalpa and Sarahan.',
     keywords: ['Luxury Hotels Kinnaur', 'Best Hotels Kalpa', 'Premium Stays Sarahan', '5 Star Experience Kinnaur'],
     alternates: { canonical: '/luxury-hotels-in-kinnaur-valley' },
+    ...pagePreview('Luxury Hotels in Kinnaur Valley | Premium Stays 2025', 'Discover the finest luxury hotels in Kinnaur. Experience premium comfort, wooden interiors, and stunning mountain views in Kalpa and Sarahan.', '/luxury-hotels-in-kinnaur-valley', '/images/luxury-hero.webp'),
 };
 
 export default function LuxuryKinnaurPage() {

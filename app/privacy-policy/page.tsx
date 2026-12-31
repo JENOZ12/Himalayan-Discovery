@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 
 export const metadata: Metadata = {
     title: 'Privacy Policy',
     description: 'How Himalayan Discovery collects and uses the details you share when you enquire or book.',
     alternates: { canonical: '/privacy-policy' },
+    ...pagePreview('Privacy Policy', 'How Himalayan Discovery collects and uses the details you share when you enquire or book.', '/privacy-policy'),
 };
 
 export default function PrivacyPolicy() {

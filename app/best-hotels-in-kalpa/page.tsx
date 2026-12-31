@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels, totalRooms } from '@/lib/data';
 import { hotelDisplayName } from '@/lib/hotel-faq';
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     alternates: {
         canonical: '/best-hotels-in-kalpa',
     },
+    ...pagePreview('Hotels in Kalpa, Kinnaur: 3 Stays with Kinner Kailash Views', 'Hotels in Kalpa we book directly: Hotel White Nest, Hotel Royal Voyages and Hotel Him Paradise. Compare rooms, views and who each suits, then book on WhatsApp with a local Kalpa team.', '/best-hotels-in-kalpa', '/images/kalpa-hero.webp'),
 };
 
 const kalpaFaqs = [

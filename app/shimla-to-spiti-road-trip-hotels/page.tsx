@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Planning a road trip to Spiti? Here is a guide to the best hotels for your night stops in Sarahan, Kalpa, Nako, and Kaza.',
     keywords: ['Shimla to Spiti Hotels', 'Sarahan to Kalpa Stays', 'Spiti Road Trip Accommodation', 'Circuit Hotels'],
     alternates: { canonical: '/shimla-to-spiti-road-trip-hotels' },
+    ...pagePreview('Hotels on Shimla to Spiti Route | Road Trip Stays', 'Planning a road trip to Spiti? Here is a guide to the best hotels for your night stops in Sarahan, Kalpa, Nako, and Kaza.', '/shimla-to-spiti-road-trip-hotels', '/images/road-trip-hero.webp'),
 };
 
 export default function RoadTripPage() {

@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import AreaStayPage from '@/components/AreaStayPage';
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Staying near Reckong Peo? Kalpa is about 8 km uphill with views of Kinner Kailash. Compare Hotel White Nest, Royal Voyages and Him Paradise, and book with a local team.',
     keywords: ['Hotels in Reckong Peo', 'Reckong Peo hotels', 'Stay near Reckong Peo', 'Kalpa hotels', 'Peo Kinnaur hotel'],
     alternates: { canonical: '/hotels-in-reckong-peo' },
+    ...pagePreview('Hotels Near Reckong Peo: Stay in Kalpa, 8 km Above | Kinnaur', 'Staying near Reckong Peo? Kalpa is about 8 km uphill with views of Kinner Kailash. Compare Hotel White Nest, Royal Voyages and Him Paradise, and book with a local team.', '/hotels-in-reckong-peo', '/images/kalpa-hero.webp'),
 };
 
 const faqs = [
