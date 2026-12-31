@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { hotelDisplayName } from '@/lib/hotel-faq';
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Family hotels in Kalpa: Hotel White Nest has a family suite and a 4-bed room, Hotel Him Paradise and Royal Voyages have group stays with a kitchen. Kids under 5 stay free.',
     keywords: ['Family Hotels Kalpa', 'Hotels for kids Kinnaur', 'Safe hotels in Kalpa', 'Him Paradise Kalpa'],
     alternates: { canonical: '/family-hotels-in-kalpa-kinnaur' },
+    ...pagePreview('Family Hotels in Kalpa, Kinnaur: Family Suites and Group Stays', 'Family hotels in Kalpa: Hotel White Nest has a family suite and a 4-bed room, Hotel Him Paradise and Royal Voyages have group stays with a kitchen. Kids under 5 stay free.', '/family-hotels-in-kalpa-kinnaur', '/images/family-hero.webp'),
 };
 
 export default function FamilyKalpaPage() {

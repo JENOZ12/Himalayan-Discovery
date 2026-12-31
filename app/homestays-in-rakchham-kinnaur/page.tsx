@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import StayTable from '@/components/StayTable';
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     description: 'Experience the serenity of Rakchham village. Located between Sangla and Chitkul, our homestays offer river views and dense pine forest trails.',
     keywords: ['Rakchham Homestay', 'Hotels near Chitkul', 'Sangla Valley Stays', 'River View Hotels Kinnaur', 'Shambhu Lodge Rakchham'],
     alternates: { canonical: '/homestays-in-rakchham-kinnaur' },
+    ...pagePreview('Best Homestays in Rakchham | Stays near Chitkul', 'Experience the serenity of Rakchham village. Located between Sangla and Chitkul, our homestays offer river views and dense pine forest trails.', '/homestays-in-rakchham-kinnaur', '/images/rakchham-hero.webp'),
 };
 
 export default function RakchhamPage() {

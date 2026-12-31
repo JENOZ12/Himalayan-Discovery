@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import AreaStayPage from '@/components/AreaStayPage';
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Planning Chitkul? Stay in Rakchham, a short drive down the Baspa valley, at Hotel Legendary Rupin River View or The Shambhu Lodge. Distances, winter access and booking help.',
     keywords: ['Hotels in Chitkul', 'Stay near Chitkul', 'Chitkul hotels', 'Rakchham hotels', 'Chitkul last village stay'],
     alternates: { canonical: '/hotels-in-chitkul' },
+    ...pagePreview('Where to Stay Near Chitkul, Kinnaur: Rakchham Hotels and Tips', 'Planning Chitkul? Stay in Rakchham, a short drive down the Baspa valley, at Hotel Legendary Rupin River View or The Shambhu Lodge. Distances, winter access and booking help.', '/hotels-in-chitkul', '/images/rakchham-hero.webp'),
 };
 
 const faqs = [

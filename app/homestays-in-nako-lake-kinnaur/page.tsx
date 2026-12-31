@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
 import { ArrowUpRight, Mountain, Coffee } from 'lucide-react';
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Experience living in a 1000-year-old village. Stay in traditional mud houses near the sacred Nako Lake. Best homestays in Nako Kinnaur.',
     keywords: ['Nako Lake Homestay', 'Hotels in Nako', 'Nako Monastery stay', 'Mud houses Spiti'],
     alternates: { canonical: '/homestays-in-nako-lake-kinnaur' },
+    ...pagePreview('Best Homestays in Nako Lake | Authentic Clay Houses', 'Experience living in a 1000-year-old village. Stay in traditional mud houses near the sacred Nako Lake. Best homestays in Nako Kinnaur.', '/homestays-in-nako-lake-kinnaur', '/images/spiti-hotel-hero.webp'),
 };
 
 export default function NakoPage() {

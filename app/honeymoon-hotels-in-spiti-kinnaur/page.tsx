@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import FaqSchema from '@/components/FaqSchema';
 import Link from 'next/link';
 import { hotels } from '@/lib/data';
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     description: 'Plan a romantic escape to the Himalayas. luxury suites, mountain view balconies, and secluded stays perfect for honeymooners.',
     keywords: ['Spiti Honeymoon Hotels', 'Romantic Hotels Kalpa', 'Honeymoon Package Kinnaur', 'Couple Friendly Hotels Spiti'],
     alternates: { canonical: '/honeymoon-hotels-in-spiti-kinnaur' },
+    ...pagePreview('Honeymoon Hotels in Spiti & Kinnaur | Romantic Getaways', 'Plan a romantic escape to the Himalayas. luxury suites, mountain view balconies, and secluded stays perfect for honeymooners.', '/honeymoon-hotels-in-spiti-kinnaur', '/images/honeymoon-hero.webp'),
 };
 
 export default function HoneymoonPage() {

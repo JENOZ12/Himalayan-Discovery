@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pagePreview } from '@/lib/og';
 import Link from 'next/link';
 import FaqSection from '@/components/FaqSection';
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: `Which roads into Kinnaur and Spiti are open, checked ${CHECKED_ON}. The Manali side via Kunzum Pass is closed for winter; the Shimla to Kinnaur route is the winter way in. Month-by-month guide.`,
     keywords: ['Spiti road status', 'Kinnaur road status', 'Kunzum Pass status', 'Manali to Kaza road status', 'Shimla to Kaza road open', 'Kalpa road status'],
     alternates: { canonical: '/kinnaur-spiti-road-status' },
+    ...pagePreview('Kinnaur and Spiti Road Status: Shimla, Kalpa, Kaza, Kunzum Pass', `Which roads into Kinnaur and Spiti are open, checked ${CHECKED_ON}. The Manali side via Kunzum Pass is closed for winter; the Shimla to Kinnaur route is the winter way in. Month-by-month guide.`, '/kinnaur-spiti-road-status', '/images/himalayan-road.webp'),
 };
 
 const now = [
